@@ -1,0 +1,44 @@
+{
+ "bat": {
+  "name": "Batteries & critical materials",
+  "col": "#3a86ff",
+  "bg": "#e8f0ff",
+  "blurb": "From cell chemistry to end of life: Li-S cathodes with CNT hosts, SiO anodes, regenerated graphite, microbial lithium recovery from seawater, recycling business models, EV battery waste in India, used-EV exports and the social risks of battery supply chains.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><rect x=\"3\" y=\"7\" width=\"16\" height=\"10\" rx=\"2\"/><path d=\"M21 10v4\"/><path d=\"M8 12h4M10 10v4\"/></svg>"
+ },
+ "nano": {
+  "name": "Nanomaterials & advanced alloys",
+  "col": "#8a5cf6",
+  "bg": "#f1ecff",
+  "blurb": "Ex-ante footprints of carbon nanotubes, high-entropy alloys, intermetallic TiFe/FeAl and silver nanoparticles, assessed alongside the chemists who make them.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"><path d=\"M12 2l8.5 5v10L12 22l-8.5-5V7z\"/><circle cx=\"12\" cy=\"12\" r=\"2.5\"/></svg>"
+ },
+ "bio": {
+  "name": "Palm oil, POME & the bio-based economy",
+  "col": "#2a9d8f",
+  "bg": "#e3f4f1",
+  "blurb": "POME biogas electricity, palm biodiesel, bagasse biorefining, chemical sugar and nanocellulose, plus a perspective on defossilising Malaysia's chemical industry.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M5 19c0-8 5-14 15-15-1 10-7 15-15 15z\"/><path d=\"M5 19l8-8\"/></svg>"
+ },
+ "energy": {
+  "name": "Renewable energy & green campuses",
+  "col": "#f4a100",
+  "bg": "#fff4dc",
+  "blurb": "Small wind turbines in Taiwan, and a solar-PV green campus that doubles as disaster backup for its neighbours.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4\"/></svg>"
+ },
+ "circ": {
+  "name": "Circular economy & nutrient recycling",
+  "col": "#ff6f59",
+  "bg": "#ffece8",
+  "blurb": "Phosphorus recycling policy in Japan and business models for phosphogypsum recycling in China. Battery recycling papers are cross-listed here.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 12a8 8 0 0 1 14-5.3\"/><path d=\"M18 3v4h-4\"/><path d=\"M20 12a8 8 0 0 1-14 5.3\"/><path d=\"M6 21v-4h4\"/></svg>"
+ },
+ "land": {
+  "name": "Food, land & ecosystems",
+  "col": "#5a9e3d",
+  "bg": "#ebf5e4",
+  "blurb": "Shrimp aquaculture with farmer knowledge, planetary boundaries in a semi-arid river basin, and a century-long model of Japan's forests.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 22v-6\"/><path d=\"M12 3l6 8h-3l4 5H5l4-5H6z\"/></svg>"
+ }
+}

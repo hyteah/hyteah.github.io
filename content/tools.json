@@ -1,0 +1,41 @@
+[
+  {
+    "slug": "scale-up-lci",
+    "title": "Scale-up LCI calculator",
+    "status": "coming-soon",
+    "one_liner": "Turn a lab-scale recipe into a prospective industrial-scale inventory.",
+    "description": "Enter a batch chemistry as you run it at the bench: reactor volume, heating, stirring, solvents, filtration, drying. The app applies the Piccinno et al. (2016) scale-up framework and power-law scaling to produce an industrial-scale inventory with per-exchange provenance, ready for openLCA or Brightway.",
+    "paper": null,
+    "tech": ["Python", "Streamlit"],
+    "launch_url": null,
+    "repo_url": null,
+    "cover": "lab",
+    "accent": "#8a5cf6"
+  },
+  {
+    "slug": "social-hotspot-explorer",
+    "title": "Social hotspot explorer",
+    "status": "coming-soon",
+    "one_liner": "See what the mrh-eq score of a supply chain is really made of.",
+    "description": "A companion to the 2026 mrh-eq paper. Pick a country-sector, decompose its medium-risk-hours into risk level and worker-hour weighting, and compare evaluation schemes side by side to see when a hotspot points to harm and when it points to low productivity.",
+    "paper": "2026-teah-mrh-eq-metric",
+    "tech": ["Python", "Streamlit", "PSILCA"],
+    "launch_url": null,
+    "repo_url": null,
+    "cover": "soc",
+    "accent": "#ff6f59"
+  },
+  {
+    "slug": "allocation-explorer",
+    "title": "Waste-to-energy allocation explorer",
+    "status": "coming-soon",
+    "one_liner": "Watch the carbon intensity of POME biogas electricity swing with the allocation key.",
+    "description": "A companion to the 2026 economic-allocation paper. Move between mass, energy and economic allocation, change palm-oil and electricity prices, toggle avoided-methane credits, and see the carbon intensity update for four Malaysian mills.",
+    "paper": "2026-teah-hs-pome-economic-allocation",
+    "tech": ["Python", "Streamlit"],
+    "launch_url": null,
+    "repo_url": null,
+    "cover": "bio",
+    "accent": "#2a9d8f"
+  }
+]

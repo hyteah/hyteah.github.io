@@ -1,0 +1,352 @@
+{
+ "n_all": 42,
+ "n_first": 8,
+ "n_lead": 17,
+ "cites_all": 878,
+ "h_all": 18,
+ "h_core": 14,
+ "n_files": 45,
+ "tools": [
+  [
+   "ecoinvent",
+   21
+  ],
+  [
+   "openLCA",
+   15
+  ],
+  [
+   "ReCiPe",
+   8
+  ],
+  [
+   "PSILCA",
+   4
+  ],
+  [
+   "Social Hotspots Database",
+   4
+  ],
+  [
+   "SimaPro",
+   3
+  ],
+  [
+   "GaBi",
+   2
+  ],
+  [
+   "Vensim",
+   2
+  ]
+ ],
+ "n_sup": 4,
+ "n_fund": 4,
+ "venues": [
+  [
+   "Journal of Cleaner Production",
+   5
+  ],
+  [
+   "Chemical Engineering Journal",
+   4
+  ],
+  [
+   "Sustainability",
+   4
+  ],
+  [
+   "ACS Sustainable Chemistry & Engineering",
+   2
+  ],
+  [
+   "Bioresource Technology",
+   2
+  ],
+  [
+   "Journal of Hazardous Materials",
+   2
+  ],
+  [
+   "Process Safety and Environmental Protection",
+   2
+  ],
+  [
+   "Clean Technologies and Environmental Policy",
+   1
+  ],
+  [
+   "Environmental Impact Assessment Review",
+   1
+  ],
+  [
+   "Environmental Pollution",
+   1
+  ],
+  [
+   "Environmental Science & Technology",
+   1
+  ],
+  [
+   "Environmental Science: Nano",
+   1
+  ],
+  [
+   "Geoderma",
+   1
+  ],
+  [
+   "International Journal of Hydrogen Energy",
+   1
+  ],
+  [
+   "Journal of Environmental Management",
+   1
+  ],
+  [
+   "Journal of Industrial Ecology",
+   1
+  ],
+  [
+   "Journal of Materials Chemistry A",
+   1
+  ],
+  [
+   "Journal of Sustainability",
+   1
+  ],
+  [
+   "Nanoscale Advances",
+   1
+  ],
+  [
+   "Nature Communications",
+   1
+  ],
+  [
+   "Proceedings of the 9th International Conference on Social LCA (S-LCA 2024), Curitiba, Brazil",
+   1
+  ],
+  [
+   "RSC Sustainability",
+   1
+  ],
+  [
+   "Resources, Conservation & Recycling Advances",
+   1
+  ],
+  [
+   "Resources, Conservation and Recycling",
+   1
+  ],
+  [
+   "Scientific Reports",
+   1
+  ],
+  [
+   "Sustainable Production and Consumption",
+   1
+  ],
+  [
+   "Systems and Control Transactions",
+   1
+  ],
+  [
+   "The International Journal of Life Cycle Assessment",
+   1
+  ]
+ ],
+ "people": [
+  [
+   "Yasunori Kikuchi",
+   13,
+   "UTokyo"
+  ],
+  [
+   "Yuichiro Kanematsu",
+   6,
+   "UTokyo"
+  ],
+  [
+   "Eri Amasawa",
+   4,
+   "S-LCA & mobility"
+  ],
+  [
+   "Motoharu Onuki",
+   4,
+   "UTokyo"
+  ],
+  [
+   "Suguru Noda",
+   4,
+   "Waseda"
+  ],
+  [
+   "Nobuko Hanada",
+   4,
+   "Waseda"
+  ],
+  [
+   "Yasukazu Kobayashi",
+   4,
+   "AIST"
+  ],
+  [
+   "Heng Shue Teah",
+   2,
+   "UTokyo"
+  ],
+  [
+   "Khang Wei Tan",
+   2,
+   "XMUM"
+  ],
+  [
+   "Jing Wu",
+   2,
+   "Nankai Univ."
+  ],
+  [
+   "Wei-Cheng Wang",
+   2,
+   "NCKU"
+  ]
+ ],
+ "geo": [
+  [
+   "Japan",
+   7
+  ],
+  [
+   "Malaysia",
+   3
+  ],
+  [
+   "Taiwan",
+   3
+  ],
+  [
+   "China",
+   2
+  ],
+  [
+   "India",
+   1
+  ],
+  [
+   "Global South (10 export destinations)",
+   1
+  ],
+  [
+   "Pakistan (recycling comparison)",
+   1
+  ]
+ ],
+ "credit": [
+  [
+   "Writing – review & editing",
+   11
+  ],
+  [
+   "Conceptualization",
+   10
+  ],
+  [
+   "Formal analysis",
+   10
+  ],
+  [
+   "Methodology",
+   9
+  ],
+  [
+   "Investigation",
+   7
+  ],
+  [
+   "Writing – original draft",
+   7
+  ],
+  [
+   "Visualization",
+   5
+  ],
+  [
+   "Funding acquisition",
+   4
+  ],
+  [
+   "Supervision",
+   4
+  ],
+  [
+   "Data curation",
+   3
+  ],
+  [
+   "Resources",
+   3
+  ],
+  [
+   "Validation",
+   2
+  ],
+  [
+   "Software",
+   1
+  ]
+ ],
+ "highlights": [
+  {
+   "id": 42,
+   "big": "78 kg CO2e/kWh",
+   "why": "Prospective LCA showing that Li-S cells with CNT hosts can beat graphite-NMC on climate change by 20%, which tells developers which design levers matter."
+  },
+  {
+   "id": 28,
+   "big": "28.55 → 0.48",
+   "why": "kg CO2e per g of CNT, from on-substrate to fluidized-bed CVD. My most-cited lead paper, it set a scale-up benchmark for nanocarbon footprints."
+  },
+  {
+   "id": 31,
+   "big": "engage, not divest",
+   "why": "A critique of the mrh-eq metric in database S-LCA: worker-hour weighting can penalise less automated economies instead of pointing to real harm."
+  },
+  {
+   "id": 43,
+   "big": "4.57 vs 0.52",
+   "why": "kg CO2e/kWh for POME-biogas electricity under mass vs economic allocation. The case for economic allocation in waste-to-energy accounting, from four Malaysian plants."
+  },
+  {
+   "id": 40,
+   "big": ">95% Li",
+   "why": "Recovered from seawater in hours by microbe-driven intercalation (Nature Communications). I performed the TEA and LCA."
+  },
+  {
+   "id": 1,
+   "big": "EV waste wave",
+   "why": "Dynamic projection of India's battery waste under its EV policy, showing it will outpace current waste-management capacity."
+  }
+ ],
+ "liu_roles": [
+  [
+   "Hsu et al. 2016",
+   "Performed and interpreted XAS analysis; discussion and editing (Sci. Rep.)"
+  ],
+  [
+   "Than et al. 2025",
+   "Conceptualization (Chem. Eng. J.)"
+  ],
+  [
+   "Ocba et al. 2026",
+   "Formal analysis, visualization, resources (Geoderma)"
+  ],
+  [
+   "Huangmee 2024, 2026",
+   "Writing – review & editing (J. Environ. Manage.; Bioresour. Technol.)"
+  ]
+ ],
+ "cites_liu": 419,
+ "cites_core": 459
+}

@@ -1,0 +1,79 @@
+{
+ "lca": {
+  "abbr": "LCA",
+  "name": "Life cycle assessment",
+  "grp": "A",
+  "col": "#0f6b5a",
+  "d": "Process-based attributional LCA, cradle-to-gate and cradle-to-grave. I build inventories from lab, plant and literature data (ecoinvent; openLCA/SimaPro), find hotspots and run ReCiPe/IPCC impact methods."
+ },
+ "plca": {
+  "abbr": "pLCA",
+  "name": "Prospective LCA of emerging tech",
+  "grp": "A",
+  "col": "#8a5cf6",
+  "d": "Ex-ante assessment of lab-scale chemistries and materials, scaled up to industrial conditions so R&D can be steered early. Cases: CNTs, high-entropy alloys, AgNPs, Li-S, graphite regeneration, lithium recovery."
+ },
+ "slca": {
+  "abbr": "S-LCA",
+  "name": "Social life cycle assessment",
+  "grp": "A",
+  "col": "#ff6f59",
+  "d": "Database-driven social risk screening (PSILCA, Social Hotspots Database) of phosphorus, energy storage and EV-battery supply chains, with a critical look at worker-hour weighting."
+ },
+ "lcsa": {
+  "abbr": "LCSA",
+  "name": "Life cycle sustainability assessment",
+  "grp": "A",
+  "col": "#e76f51",
+  "d": "Joining environmental, economic and social pillars: LCA with LCC/TEA, resilience co-benefits and social indicators, and dynamic triple-bottom-line business models."
+ },
+ "tea": {
+  "abbr": "TEA",
+  "name": "Techno-economic analysis & LCC",
+  "grp": "A",
+  "col": "#f4a100",
+  "d": "Costs, payback periods and eco-efficiency next to the LCA: PV campus LCC, nanocellulose TEA, microbial lithium recovery, recycling business economics and economic allocation."
+ },
+ "mfa": {
+  "abbr": "MFA",
+  "name": "Material flow & stock modelling",
+  "grp": "A",
+  "col": "#3a86ff",
+  "d": "Tracking stocks and flows over time: EV battery waste projections for India, phosphorus flows in Japan, and age-class forest stocks over 100 years."
+ },
+ "sd": {
+  "abbr": "SD",
+  "name": "System dynamics & simulation",
+  "grp": "A",
+  "col": "#277da1",
+  "d": "Vensim-based system dynamics and backcasting models that link stakeholder behaviour, policy and economics, e.g. circular business models for LIBs and phosphogypsum."
+ },
+ "meth": {
+  "abbr": "M+",
+  "name": "LCA method development",
+  "grp": "B",
+  "col": "#9b5de5",
+  "d": "Making assessments fairer and more decision-relevant: performance-based functional units, allocation and crediting choices, and the mrh-eq metric and PSILCA workflow."
+ },
+ "policy": {
+  "abbr": "Pol",
+  "name": "Policy & scenario analysis",
+  "grp": "B",
+  "col": "#43aa8b",
+  "d": "Turning results into scenarios people can act on: EV policy in India, recycling mandates in Japan, vehicle exports to the Global South, forestry planning and defossilisation."
+ },
+ "part": {
+  "abbr": "Co",
+  "name": "Participatory & knowledge co-production",
+  "grp": "B",
+  "col": "#90be6d",
+  "d": "Bringing farmers' experiential knowledge and local perception into quantitative frameworks where monitoring data run thin."
+ },
+ "pb": {
+  "abbr": "PB",
+  "name": "Absolute sustainability",
+  "grp": "B",
+  "col": "#577590",
+  "d": "Downscaling planetary boundaries to a regional safe operating space for a semi-arid river basin."
+ }
+}

@@ -1,0 +1,1494 @@
+[
+ {
+  "id": 13,
+  "year": 2026,
+  "title": "Amine-functionalized oyster shell waste for hexavalent chromium removal and phosphate recovery",
+  "authors": [
+   "Kamonchanok Huangmee",
+   "Liang-Ching Hsu",
+   "Guan-Ru Liu",
+   "Pei-Chieh Tseng",
+   "Heng Yi Teah",
+   "Yu-Min Tzou",
+   "Nhu Anh Thi Than",
+   "Han-Yu Hsueh",
+   "Yu-Ting Liu"
+  ],
+  "tpos": 5,
+  "journal": "Bioresource Technology",
+  "vol": "458",
+  "page": "135112",
+  "doi": "10.1016/j.biortech.2026.135112",
+  "cites": 0,
+  "group": "liu",
+  "roles": [
+   "Co-author"
+  ],
+  "credit": [
+   "Writing – review & editing"
+  ],
+  "skills": [],
+  "theme": "geo",
+  "theme2": [],
+  "hook": "Amine-functionalised oyster-shell waste for Cr(VI) removal and phosphate recovery.",
+  "lead": false,
+  "wiki": null
+ },
+ {
+  "id": 31,
+  "year": 2026,
+  "title": "Deconstructing the mrh-eq metric in database-driven S-LCA: why social hotspots demand engagement, not divestment",
+  "authors": [
+   "Heng Yi Teah",
+   "Lukas Messmann",
+   "Eri Amasawa",
+   "Yasunori Kikuchi"
+  ],
+  "tpos": 1,
+  "journal": "The International Journal of Life Cycle Assessment",
+  "vol": "31",
+  "page": "149",
+  "doi": "10.1007/s11367-026-02725-x",
+  "cites": 0,
+  "group": "core",
+  "roles": [
+   "First author",
+   "Corresponding"
+  ],
+  "credit": [],
+  "skills": [
+   "slca",
+   "meth"
+  ],
+  "theme": "bat",
+  "theme2": [],
+  "hook": "Unpacks the mrh-eq metric: worker-hour weighting conflates social harm with low productivity. Social hotspots call for engagement, not divestment.",
+  "lead": true,
+  "wiki": "2026-teah-mrh-eq-metric"
+ },
+ {
+  "id": 43,
+  "year": 2026,
+  "title": "Economic allocation in wastewater-to-energy life cycle assessment: Carbon value and mitigation co-benefits of palm oil mill effluent in the Global South",
+  "authors": [
+   "Heng Shue Teah",
+   "Heng Yi Teah",
+   "Yi Jing Chan",
+   "Mohd Amran Bin Mohd Yusof",
+   "Xin Yun Kiew",
+   "Yasunori Kikuchi",
+   "Aya Suzuki"
+  ],
+  "tpos": 2,
+  "journal": "Process Safety and Environmental Protection",
+  "vol": "214",
+  "page": "109123",
+  "doi": "10.1016/j.psep.2026.109123",
+  "cites": 0,
+  "group": "core",
+  "roles": [
+   "Corresponding"
+  ],
+  "credit": [
+   "Writing – review & editing",
+   "Visualization",
+   "Validation",
+   "Software",
+   "Methodology",
+   "Investigation",
+   "Formal analysis",
+   "Data curation",
+   "Conceptualization"
+  ],
+  "skills": [
+   "lca",
+   "meth",
+   "tea"
+  ],
+  "theme": "bio",
+  "theme2": [
+   "energy"
+  ],
+  "hook": "POME biogas electricity in Malaysia: allocation swings carbon intensity from 4.57 (mass) to 0.52 kg CO2e/kWh (economic); −3.8 net with avoided methane.",
+  "lead": true,
+  "wiki": "2026-teah-hs-pome-economic-allocation"
+ },
+ {
+  "id": 40,
+  "year": 2026,
+  "title": "Electrode-free bioelectrochemical intercalation for scalable lithium recovery",
+  "authors": [
+   "Kohei Shimokawa",
+   "Duyen Minh Pham",
+   "Heng Yi Teah",
+   "Xizi Long",
+   "Yasunori Kikuchi",
+   "Akihiro Okamoto"
+  ],
+  "tpos": 3,
+  "journal": "Nature Communications",
+  "vol": "17",
+  "page": "5400",
+  "doi": "10.1038/s41467-026-74500-3",
+  "cites": 0,
+  "group": "core",
+  "roles": [
+   "Co-author"
+  ],
+  "credit": [
+   "performed TEA/LCA"
+  ],
+  "skills": [
+   "plca",
+   "tea",
+   "lcsa",
+   "lca"
+  ],
+  "theme": "bat",
+  "theme2": [],
+  "hook": "Electrode-free, microbe-driven lithium intercalation recovers >95% of Li from seawater in hours; TEA/LCA shows a cost-competitive route with less brine loss.",
+  "lead": false,
+  "note": "Preprint: Research Square, 2024 (doi:10.21203/rs.3.rs-5160500/v1)",
+  "wiki": "2026-shimokawa-seawater-lithium-recovery"
+ },
+ {
+  "id": 35,
+  "year": 2026,
+  "title": "Exporting sustainability? Assessing the environmental trade-offs of secondhand electrified and conventional vehicle flows from Japan to the global south and beyond",
+  "authors": [
+   "Suyi Yang",
+   "Heng Yi Teah",
+   "Eri Amasawa",
+   "Yuichiro Kanematsu",
+   "Yasunori Kikuchi"
+  ],
+  "tpos": 2,
+  "journal": "Journal of Industrial Ecology",
+  "vol": "30",
+  "page": "2715-2731",
+  "doi": "10.1007/s44498-026-00193-y",
+  "cites": 0,
+  "group": "core",
+  "roles": [
+   "Corresponding"
+  ],
+  "credit": [
+   "Conceptualization",
+   "Methodology",
+   "Resources",
+   "Supervision",
+   "Funding acquisition",
+   "Writing—review & editing"
+  ],
+  "skills": [
+   "lca",
+   "meth",
+   "policy"
+  ],
+  "theme": "bat",
+  "theme2": [
+   "circ"
+  ],
+  "hook": "Japan's used-vehicle exports: without destination recycling they are net climate burdens, ~8,400 kg CO2e per vehicle worse than recycling at home.",
+  "lead": true,
+  "wiki": "2026-yang-used-vehicle-exports"
+ },
+ {
+  "id": 5,
+  "year": 2026,
+  "title": "From solid waste to circular value: A dynamic quantitative approach to sustainable business models in the phosphogypsum recycling industry",
+  "authors": [
+   "Yue Cui",
+   "Heng Yi Teah",
+   "Yasunori Kikuchi",
+   "Huimin Hou",
+   "Jing Wu"
+  ],
+  "tpos": 2,
+  "journal": "Environmental Impact Assessment Review",
+  "vol": "120",
+  "page": "108412",
+  "doi": "10.1016/j.eiar.2026.108412",
+  "cites": 5,
+  "group": "core",
+  "roles": [
+   "Co-author"
+  ],
+  "credit": [
+   "Conceptualization",
+   "Formal analysis",
+   "Writing – original draft",
+   "Visualization"
+  ],
+  "skills": [
+   "sd",
+   "lcsa",
+   "policy"
+  ],
+  "theme": "circ",
+  "theme2": [],
+  "hook": "A dynamic sustainable business model for phosphogypsum recycling in Guiyang, China, charting a phased shift from government-led to market-led by 2035.",
+  "lead": false,
+  "wiki": "2026-cui-phosphogypsum-business-model"
+ },
+ {
+  "id": 20,
+  "year": 2026,
+  "title": "Performance-based evaluation framework for life cycle assessment: A case study on silicon monoxide anodes for lithium-ion batteries",
+  "authors": [
+   "Tomotaro Mae",
+   "Heng Yi Teah",
+   "Masahiko Hirao",
+   "Suguru Noda"
+  ],
+  "tpos": 2,
+  "journal": "Journal of Cleaner Production",
+  "vol": "559",
+  "page": "148299",
+  "doi": "10.1016/j.jclepro.2026.148299",
+  "cites": 1,
+  "group": "core",
+  "roles": [
+   "Co-author"
+  ],
+  "credit": [
+   "Writing – review & editing",
+   "Visualization",
+   "Resources",
+   "Methodology"
+  ],
+  "skills": [
+   "lca",
+   "plca",
+   "meth"
+  ],
+  "theme": "bat",
+  "theme2": [],
+  "hook": "A performance-based functional unit (per kAh of delivered lifetime capacity) for SiO/C anodes: they match graphite only at 94% capacity over 1,300 cycles.",
+  "lead": false,
+  "wiki": "2026-mae-sio-c-anode-performance-lca"
+ },
+ {
+  "id": 7,
+  "year": 2026,
+  "title": "Simulating forest transition for sustainable forestry planning in Japan: A backcasting model of roundwood supply and carbon stocks with operational and regional considerations",
+  "authors": [
+   "Ziyi Han",
+   "Kazutake Oosawa",
+   "Yuichiro Kanematsu",
+   "Heng Yi Teah",
+   "Yasunori Kikuchi"
+  ],
+  "tpos": 4,
+  "journal": "Resources, Conservation & Recycling Advances",
+  "vol": "29",
+  "page": "200314",
+  "doi": "10.1016/j.rcradv.2026.200314",
+  "cites": 2,
+  "group": "core",
+  "roles": [
+   "Co-author"
+  ],
+  "credit": [
+   "Writing – review & editing",
+   "Supervision",
+   "Resources"
+  ],
+  "skills": [
+   "sd",
+   "mfa",
+   "policy"
+  ],
+  "theme": "land",
+  "theme2": [],
+  "hook": "FM2-CF, a 100-year backcasting model of Japan's forest transition linking age classes, roundwood supply and CO2 fixation by prefecture.",
+  "lead": false,
+  "wiki": "2026-han-forest-transition-backcasting"
+ },
+ {
+  "id": 39,
+  "year": 2026,
+  "title": "Soil-order stratified pedotransfer functions for particulate and mineral-associated organic carbon in Taiwan Topsoils: Contrasting controls in Ultisols and Inceptisols",
+  "authors": [
+   "Mel Adelle Ocba",
+   "Chun-Chien Yen",
+   "Liang-Ching Hsu",
+   "Yen-Lin Cho",
+   "Han-Yu Chen",
+   "Mei-Hsia Huang",
+   "Heng Yi Teah",
+   "Yu-Min Tzou",
+   "Chien-Hui Syu",
+   "Yu-Ting Liu"
+  ],
+  "tpos": 7,
+  "journal": "Geoderma",
+  "vol": "473",
+  "page": "117968",
+  "doi": "10.1016/j.geoderma.2026.117968",
+  "cites": 1,
+  "group": "liu",
+  "roles": [
+   "Co-author"
+  ],
+  "credit": [
+   "Visualization",
+   "Resources",
+   "Formal analysis"
+  ],
+  "skills": [],
+  "theme": "geo",
+  "theme2": [],
+  "hook": "Soil-order-stratified pedotransfer functions for particulate and mineral-associated soil carbon in Taiwan.",
+  "lead": false,
+  "wiki": null
+ },
+ {
+  "id": 44,
+  "year": 2025,
+  "title": "Anaerobic Fe(II) bio-oxidation by Cyanidiophyceae to enhance As(III) removal: A novel and efficient biological material toward resilient remediation",
+  "authors": [
+   "Nhu Anh Thi Than",
+   "Liang Ching Hsu",
+   "Yu-Hsien Chen",
+   "Kamonchanok Huangmee",
+   "Chun-Chieh Wang",
+   "Heng Yi Teah",
+   "Yu-Min Tzou",
+   "Yen-Lin Cho",
+   "Yu-Ting Liu"
+  ],
+  "tpos": 6,
+  "journal": "Chemical Engineering Journal",
+  "vol": "523",
+  "page": "168303",
+  "doi": "10.1016/j.cej.2025.168303",
+  "cites": 1,
+  "group": "liu",
+  "roles": [
+   "Co-author"
+  ],
+  "credit": [
+   "Conceptualization"
+  ],
+  "skills": [],
+  "theme": "geo",
+  "theme2": [],
+  "hook": "Fe(II) bio-oxidation by Cyanidiophyceae to enhance As(III) removal.",
+  "lead": false,
+  "wiki": null
+ },
+ {
+  "id": 23,
+  "year": 2025,
+  "title": "Environmentally friendly regeneration of graphite from spent lithium-ion batteries for sustainable anode material reuse",
+  "authors": [
+   "Subramanian Natarajan",
+   "Tomotaro Mae",
+   "Heng Yi Teah",
+   "Hiroki Sakurai",
+   "Suguru Noda"
+  ],
+  "tpos": 3,
+  "journal": "Journal of Materials Chemistry A",
+  "vol": "13",
+  "page": "4984-4993",
+  "doi": "10.1039/d4ta07618d",
+  "cites": 50,
+  "group": "core",
+  "roles": [
+   "Co-author"
+  ],
+  "credit": [
+   "methodology",
+   "writing – review and editing"
+  ],
+  "skills": [
+   "lca",
+   "plca"
+  ],
+  "theme": "bat",
+  "theme2": [
+   "circ"
+  ],
+  "hook": "Regenerated graphite from spent Li-ion batteries recovers 325–338 mAh/g after 150 cycles; LCA compares the regeneration routes.",
+  "lead": false,
+  "wiki": "2025-natarajan-graphite-regeneration"
+ },
+ {
+  "id": 30,
+  "year": 2025,
+  "title": "Improving the PSILCA Database Approach for Social Life Cycle Assessment: A Case of End-of-Life Electric Vehicle Policies",
+  "authors": [
+   "Heng Yi Teah",
+   "Suyi Yang",
+   "Jiaqi Yang",
+   "Eri Amasawa",
+   "Yasunori Kikuchi"
+  ],
+  "tpos": 1,
+  "journal": "Journal of Sustainability",
+  "vol": "1",
+  "page": null,
+  "doi": "10.55845/jos-2025-1237",
+  "cites": 2,
+  "group": "core",
+  "roles": [
+   "First author",
+   "Corresponding"
+  ],
+  "credit": [],
+  "skills": [
+   "slca",
+   "meth",
+   "policy",
+   "lcsa"
+  ],
+  "theme": "bat",
+  "theme2": [
+   "circ"
+  ],
+  "hook": "Recycled EV-battery materials carry lower social risk than virgin imports, unless recycling moves to countries such as Pakistan. Also proposes fixes to PSILCA.",
+  "lead": true,
+  "wiki": "2025-teah-psilca-improvement"
+ },
+ {
+  "id": 34,
+  "year": 2025,
+  "title": "Life cycle assessment and techno-economic analysis of nanocellulose synthesis via chlorine-free biomass pretreatments",
+  "authors": [
+   "Khai Jie Wong",
+   "Yu Xuan Leiu",
+   "Do Yee Hoo",
+   "Yasunori Kikuchi",
+   "Yuichiro Kanematsu",
+   "Khang Wei Tan",
+   "Heng Yi Teah"
+  ],
+  "tpos": 7,
+  "journal": "Process Safety and Environmental Protection",
+  "vol": "203",
+  "page": "107912",
+  "doi": "10.1016/j.psep.2025.107912",
+  "cites": 18,
+  "group": "core",
+  "roles": [
+   "Corresponding",
+   "Last author"
+  ],
+  "credit": [
+   "Writing – review & editing",
+   "Methodology"
+  ],
+  "skills": [
+   "lca",
+   "tea",
+   "lcsa",
+   "plca"
+  ],
+  "theme": "bio",
+  "theme2": [
+   "nano"
+  ],
+  "hook": "LCA + TEA of chlorine-free nanocellulose routes: CNF-AP is the greenest and CNF-HPAC the most cost-effective at scale.",
+  "lead": true,
+  "wiki": "2025-wong-nanocellulose-lca-tea"
+ },
+ {
+  "id": 24,
+  "year": 2025,
+  "title": "Life-Cycle Assessment of Chemical Sugar Synthesis Based on Process Design for Biomanufacturing",
+  "authors": [
+   "Hiro Tabata",
+   "Satoshi Ohara",
+   "Yuichiro Kanematsu",
+   "Heng Yi Teah",
+   "Yasunori Kikuchi"
+  ],
+  "tpos": 4,
+  "journal": "Systems and Control Transactions",
+  "vol": "4",
+  "page": "1536-1541",
+  "doi": "10.69997/sct.124214",
+  "cites": 0,
+  "group": "core",
+  "roles": [
+   "Co-author"
+  ],
+  "credit": [],
+  "skills": [
+   "lca",
+   "plca"
+  ],
+  "theme": "bio",
+  "theme2": [],
+  "hook": "Process-design-based LCA of chemical sugar synthesis via formaldehyde (incl. CO2 utilisation), with gains in eutrophication, land and water over crop sugar.",
+  "lead": false,
+  "wiki": "2025-tabata-chemical-sugar-lca"
+ },
+ {
+  "id": 6,
+  "year": 2025,
+  "title": "Prospective life cycle assessment of emerging silver nanoparticle synthesis methods: One-pot polyethyleneimine chemical reduction and biological reductions",
+  "authors": [
+   "Ziyi Han",
+   "Heng Yi Teah",
+   "Izumi Hirasawa",
+   "Yasunori Kikuchi"
+  ],
+  "tpos": 2,
+  "journal": "Journal of Cleaner Production",
+  "vol": "494",
+  "page": "145012",
+  "doi": "10.1016/j.jclepro.2025.145012",
+  "cites": 21,
+  "group": "core",
+  "roles": [
+   "Corresponding"
+  ],
+  "credit": [
+   "Writing – review & editing",
+   "Supervision",
+   "Methodology",
+   "Funding acquisition",
+   "Conceptualization"
+  ],
+  "skills": [
+   "plca",
+   "lca"
+  ],
+  "theme": "nano",
+  "theme2": [],
+  "hook": "Prospective LCA of silver nanoparticle synthesis: one-pot biological reduction with secondary silver reaches 472–534 kg CO2e/kg at industrial scale, below chemical routes.",
+  "lead": true,
+  "wiki": "2025-han-silver-nanoparticle-plca"
+ },
+ {
+  "id": 8,
+  "year": 2025,
+  "title": "Sustainability by defossilization: from global insights to a closer look at Malaysia",
+  "authors": [
+   "Do Yee Hoo",
+   "Wen Siong Poh",
+   "Yasunori Kikuchi",
+   "Yuichiro Kanematsu",
+   "Heng Yi Teah",
+   "Khang Wei Tan"
+  ],
+  "tpos": 5,
+  "journal": "RSC Sustainability",
+  "vol": "3",
+  "page": "5109-5117",
+  "doi": "10.1039/d5su00251f",
+  "cites": 1,
+  "group": "core",
+  "roles": [
+   "Corresponding"
+  ],
+  "credit": [],
+  "skills": [
+   "policy"
+  ],
+  "theme": "bio",
+  "theme2": [],
+  "hook": "Perspective on material defossilization: chemicals emit ~935 Mt CO2e a year, and Malaysia's biomass base positions it for a bio-based transition.",
+  "lead": true,
+  "wiki": "2025-hoo-defossilization-malaysia"
+ },
+ {
+  "id": 4,
+  "year": 2024,
+  "title": "Design and assessment of sustainable spent automobile lithium-ion battery industries in Japan: A system dynamic business model approach",
+  "authors": [
+   "Yue Cui",
+   "Heng Yi Teah",
+   "Yi Dou",
+   "Yuichiro Kanematsu",
+   "Ayumi Yamaki",
+   "Tomoya Yonetsuka",
+   "I-Shin Chang",
+   "Jing Wu",
+   "Yasunori Kikuchi"
+  ],
+  "tpos": 2,
+  "journal": "Journal of Cleaner Production",
+  "vol": "479",
+  "page": "144078",
+  "doi": "10.1016/j.jclepro.2024.144078",
+  "cites": 14,
+  "group": "core",
+  "roles": [
+   "Co-author"
+  ],
+  "credit": [
+   "Writing – original draft",
+   "Visualization",
+   "Investigation",
+   "Funding acquisition",
+   "Formal analysis",
+   "Conceptualization"
+  ],
+  "skills": [
+   "sd",
+   "tea",
+   "policy"
+  ],
+  "theme": "bat",
+  "theme2": [
+   "circ"
+  ],
+  "hook": "System-dynamics business models for spent EV batteries in Japan: a circular industry can work without subsidies if stakeholders share community interests.",
+  "lead": false,
+  "wiki": "2024-cui-lib-recycling-system-dynamics"
+ },
+ {
+  "id": 42,
+  "year": 2024,
+  "title": "Life cycle assessment of lithium-sulfur batteries with carbon nanotube hosts: Insights from lab experiments",
+  "authors": [
+   "Heng Yi Teah",
+   "Qi Zhang",
+   "Kotaro Yasui",
+   "Suguru Noda"
+  ],
+  "tpos": 1,
+  "journal": "Sustainable Production and Consumption",
+  "vol": "48",
+  "page": "280-288",
+  "doi": "10.1016/j.spc.2024.05.022",
+  "cites": 8,
+  "group": "core",
+  "roles": [
+   "First author",
+   "Corresponding"
+  ],
+  "credit": [
+   "Writing – review & editing",
+   "Writing – original draft",
+   "Visualization",
+   "Investigation",
+   "Formal analysis",
+   "Conceptualization"
+  ],
+  "skills": [
+   "lca",
+   "plca"
+  ],
+  "theme": "bat",
+  "theme2": [],
+  "hook": "Li-S batteries with CNT hosts can reach 78 kg CO2e/kWh, 20% below graphite-NMC, with 26–79% lower toxicity and acidification.",
+  "lead": true,
+  "wiki": "2024-teah-lithium-sulfur-battery-lca"
+ },
+ {
+  "id": 29,
+  "year": 2024,
+  "title": "Screening Social Hotspots of Energy Storage Systems for Application in Japan",
+  "authors": [
+   "Heng Yi Teah",
+   "Lukas Messmann",
+   "Eri Amasawa",
+   "Noburu Taniguchi",
+   "Yasunori Kikuchi"
+  ],
+  "tpos": 1,
+  "journal": "Proceedings of the 9th International Conference on Social LCA (S-LCA 2024), Curitiba, Brazil",
+  "vol": null,
+  "page": null,
+  "doi": null,
+  "cites": null,
+  "group": "core",
+  "roles": [
+   "First author",
+   "Corresponding"
+  ],
+  "credit": [],
+  "skills": [
+   "slca",
+   "meth"
+  ],
+  "theme": "bat",
+  "theme2": [],
+  "hook": "Three PSILCA screening modes for PbA, NMC and LFP storage batteries: LFP carries the lowest social risk, PbA the highest.",
+  "lead": true,
+  "url": "https://hal.science/hal-04770584",
+  "wiki": "2024-teah-ess-social-hotspots"
+ },
+ {
+  "id": 12,
+  "year": 2024,
+  "title": "Thiol-functionalized black carbon as effective and economical materials for Cr(VI) removal: Simultaneous sorption and reduction",
+  "authors": [
+   "Kamonchanok Huangmee",
+   "Liang-Ching Hsu",
+   "Yu-Min Tzou",
+   "Yen-Lin Cho",
+   "Chih-Hao Liao",
+   "Heng Yi Teah",
+   "Yu-Ting Liu"
+  ],
+  "tpos": 6,
+  "journal": "Journal of Environmental Management",
+  "vol": "360",
+  "page": "121074",
+  "doi": "10.1016/j.jenvman.2024.121074",
+  "cites": 15,
+  "group": "liu",
+  "roles": [
+   "Co-author"
+  ],
+  "credit": [
+   "Writing – review & editing"
+  ],
+  "skills": [],
+  "theme": "geo",
+  "theme2": [],
+  "hook": "Thiol-functionalised black carbon from rice straw for Cr(VI) removal.",
+  "lead": false,
+  "wiki": null
+ },
+ {
+  "id": 1,
+  "year": 2023,
+  "title": "Ambitious EV policy expedites the e-waste and socio-environmental impacts in India",
+  "authors": [
+   "Vivek Anand Asokan",
+   "Heng Yi Teah",
+   "Erin Kawazu",
+   "Yasuhiko Hotta"
+  ],
+  "tpos": 2,
+  "journal": "Resources, Conservation and Recycling",
+  "vol": "190",
+  "page": "106829",
+  "doi": "10.1016/j.resconrec.2022.106829",
+  "cites": 44,
+  "group": "core",
+  "roles": [
+   "Corresponding"
+  ],
+  "credit": [
+   "Investigation",
+   "Formal analysis",
+   "Methodology",
+   "Validation",
+   "Writing – original draft",
+   "Writing – review & editing"
+  ],
+  "skills": [
+   "mfa",
+   "lca",
+   "policy"
+  ],
+  "theme": "bat",
+  "theme2": [
+   "circ"
+  ],
+  "hook": "Projected India's EV battery waste to 2050: lead-acid waste peaks in 2027 while lithium-ion waste outgrows today's recycling capacity.",
+  "lead": true,
+  "wiki": "2023-asokan-india-ev-ewaste"
+ },
+ {
+  "id": 18,
+  "year": 2023,
+  "title": "Environmentally friendly molten salt synthesis of high-entropy AlCoCrFeNi alloy powder with high catalytic hydrogenation activity",
+  "authors": [
+   "Yasukazu Kobayashi",
+   "Heng Yi Teah",
+   "Shota Yokoyama",
+   "Ryo Shoji",
+   "Nobuko Hanada"
+  ],
+  "tpos": 2,
+  "journal": "International Journal of Hydrogen Energy",
+  "vol": "48",
+  "page": "30963-30973",
+  "doi": "10.1016/j.ijhydene.2023.04.224",
+  "cites": 14,
+  "group": "core",
+  "roles": [
+   "Corresponding"
+  ],
+  "credit": [],
+  "skills": [
+   "plca",
+   "lca"
+  ],
+  "theme": "nano",
+  "theme2": [],
+  "hook": "Molten-salt AlCoCrFeNi high-entropy alloy powder at 125 kg CO2e/kg, at least 54% below the dealloying route.",
+  "lead": true,
+  "wiki": "2023-kobayashi-hea-alcocrfeni-molten-salt"
+ },
+ {
+  "id": 19,
+  "year": 2023,
+  "title": "Hybridize magnesium-iron layered double hydroxide with biopolymers to develop multiple pathways for phosphate sorption and release: A potential slow release phosphorus fertilizer",
+  "authors": [
+   "Wen-Hui Li",
+   "Liang-Ching Hsu",
+   "Yu-Min Tzou",
+   "Yi-Chun Chen",
+   "Heng Yi Teah",
+   "Yu-Yu Kung",
+   "Han-Yu Chen",
+   "Yu-Ting Liu"
+  ],
+  "tpos": 5,
+  "journal": "Chemical Engineering Journal",
+  "vol": "473",
+  "page": "145451",
+  "doi": "10.1016/j.cej.2023.145451",
+  "cites": 19,
+  "group": "liu",
+  "roles": [
+   "Co-author"
+  ],
+  "credit": [],
+  "skills": [],
+  "theme": "geo",
+  "theme2": [],
+  "hook": "Mg–Fe layered double hydroxide–biopolymer hybrids as slow-release phosphorus fertilisers.",
+  "lead": false,
+  "wiki": null
+ },
+ {
+  "id": 36,
+  "year": 2023,
+  "title": "Selective saccharification of crude glycerol pretreated sugarcane bagasse via fast pyrolysis: Reaction kinetics and life cycle assessment",
+  "authors": [
+   "Yingchuan Zhang",
+   "Heng Yi Teah",
+   "Feixiang Xu",
+   "Tao Zhou",
+   "Zhengxiao Guo",
+   "Liqun Jiang"
+  ],
+  "tpos": 2,
+  "journal": "Bioresource Technology",
+  "vol": "382",
+  "page": "129166",
+  "doi": "10.1016/j.biortech.2023.129166",
+  "cites": 18,
+  "group": "core",
+  "roles": [
+   "Co-author"
+  ],
+  "credit": [
+   "Data curation",
+   "Writing – review & editing"
+  ],
+  "skills": [
+   "lca",
+   "plca"
+  ],
+  "theme": "bio",
+  "theme2": [],
+  "hook": "Crude-glycerol pretreatment lifts levoglucosan yield from bagasse pyrolysis to 44.4%, with lower impacts than acid pretreatment.",
+  "lead": false,
+  "wiki": "2023-zhang-crude-glycerol-saccharification"
+ },
+ {
+  "id": 17,
+  "year": 2022,
+  "title": "A Molten Salt Synthesis Method of the High-Entropy Alloy CrMnFeCoNi for High Catalytic Performance and Low Life Cycle GHG Emissions",
+  "authors": [
+   "Yasukazu Kobayashi",
+   "Heng Yi Teah",
+   "Shota Yokoyama",
+   "Ryo Shoji",
+   "Nobuko Hanada"
+  ],
+  "tpos": 2,
+  "journal": "ACS Sustainable Chemistry & Engineering",
+  "vol": "10",
+  "page": "15046-15057",
+  "doi": "10.1021/acssuschemeng.2c04007",
+  "cites": 19,
+  "group": "core",
+  "roles": [
+   "Corresponding"
+  ],
+  "credit": [],
+  "skills": [
+   "plca",
+   "lca"
+  ],
+  "theme": "nano",
+  "theme2": [],
+  "hook": "Molten-salt synthesis of the high-entropy alloy CrMnFeCoNi: better catalysis and 20% lower life cycle GHG (121 kg CO2e/kg) than etching.",
+  "lead": true,
+  "wiki": "2022-kobayashi-hea-crmnfeconi-molten-salt"
+ },
+ {
+  "id": 37,
+  "year": 2022,
+  "title": "Oxidative removal of thallium(I) using Al beverage can waste with amendments of Fe: Tl speciation and removal mechanisms",
+  "authors": [
+   "Kai-Yue Chen",
+   "Yu-Min Tzou",
+   "Liang-Ching Hsu",
+   "Jun-Wei Guo",
+   "Yen-Lin Cho",
+   "Heng-Yi Teah",
+   "Yi-Cheng Hsieh",
+   "Yu-Ting Liu"
+  ],
+  "tpos": 6,
+  "journal": "Chemical Engineering Journal",
+  "vol": "427",
+  "page": "130846",
+  "doi": "10.1016/j.cej.2021.130846",
+  "cites": 25,
+  "group": "liu",
+  "roles": [
+   "Co-author"
+  ],
+  "credit": [],
+  "skills": [],
+  "theme": "geo",
+  "theme2": [],
+  "hook": "Removing thallium with aluminium beverage-can waste (up to 99.8%).",
+  "lead": false,
+  "wiki": null
+ },
+ {
+  "id": 14,
+  "year": 2021,
+  "title": "Chemical synthesis of unique intermetallic TiFe nanostructures originating from the morphology of oxide precursors",
+  "authors": [
+   "Yasukazu Kobayashi",
+   "Heng Yi Teah",
+   "Nobuko Hanada"
+  ],
+  "tpos": 2,
+  "journal": "Nanoscale Advances",
+  "vol": "3",
+  "page": "5284-5291",
+  "doi": "10.1039/d1na00251a",
+  "cites": 15,
+  "group": "core",
+  "roles": [
+   "Co-author"
+  ],
+  "credit": [
+   "Formal analysis"
+  ],
+  "skills": [
+   "plca",
+   "lca"
+  ],
+  "theme": "nano",
+  "theme2": [],
+  "hook": "A low-temperature (600 °C) molten-salt route to layered intermetallic TiFe nanostructures for hydrogen storage, screened with LCA.",
+  "lead": false,
+  "note": "ESI also on file",
+  "wiki": "2021-kobayashi-tife-nanostructures"
+ },
+ {
+  "id": 16,
+  "year": 2021,
+  "title": "Environmentally friendly chemical synthesis of intermetallic iron aluminide submicrometer particles",
+  "authors": [
+   "Yasukazu Kobayashi",
+   "Heng Yi Teah",
+   "Nobuko Hanada"
+  ],
+  "tpos": 2,
+  "journal": "Journal of Cleaner Production",
+  "vol": "316",
+  "page": "128264",
+  "doi": "10.1016/j.jclepro.2021.128264",
+  "cites": 8,
+  "group": "core",
+  "roles": [
+   "Co-author"
+  ],
+  "credit": [
+   "Investigation",
+   "Methodology",
+   "Data curation",
+   "Writing – review & editing"
+  ],
+  "skills": [
+   "plca",
+   "lca"
+  ],
+  "theme": "nano",
+  "theme2": [],
+  "hook": "Chemical synthesis of high-surface-area FeAl particles (88 m²/g) at 566 MJ and 41 kg CO2e per kg product.",
+  "lead": false,
+  "wiki": "2021-kobayashi-feal-cah2-synthesis"
+ },
+ {
+  "id": 28,
+  "year": 2020,
+  "title": "Life Cycle Greenhouse Gas Emissions of Long and Pure Carbon Nanotubes Synthesized via On-Substrate and Fluidized-Bed Chemical Vapor Deposition",
+  "authors": [
+   "Heng Yi Teah",
+   "Toshihiro Sato",
+   "Katsuya Namiki",
+   "Mayu Asaka",
+   "Kaisheng Feng",
+   "Suguru Noda"
+  ],
+  "tpos": 1,
+  "journal": "ACS Sustainable Chemistry & Engineering",
+  "vol": "8",
+  "page": "1730-1740",
+  "doi": "10.1021/acssuschemeng.9b04542",
+  "cites": 78,
+  "group": "core",
+  "roles": [
+   "First author",
+   "Corresponding"
+  ],
+  "credit": [],
+  "skills": [
+   "lca",
+   "plca"
+  ],
+  "theme": "nano",
+  "theme2": [],
+  "hook": "Life cycle GHG of long, pure CNTs: 28.55 (on-substrate CVD) down to 0.48 kg CO2e/g (fluidized bed), approaching carbon fibre at industrial scale.",
+  "lead": true,
+  "wiki": "2020-teah-cnt-cvd-ghg"
+ },
+ {
+  "id": 38,
+  "year": 2020,
+  "title": "Molecular mechanisms for Pb removal by Cyanidiales: a potential biomaterial applied in thermo-acidic conditions",
+  "authors": [
+   "Yen-Lin Cho",
+   "Yao-Chang Lee",
+   "Liang-Ching Hsu",
+   "Chun-Chieh Wang",
+   "Pin-Chen Chen",
+   "Shao-Lun Liu",
+   "Heng-Yi Teah",
+   "Yu-Ting Liu",
+   "Yu-Min Tzou"
+  ],
+  "tpos": 7,
+  "journal": "Chemical Engineering Journal",
+  "vol": "401",
+  "page": "125828",
+  "doi": "10.1016/j.cej.2020.125828",
+  "cites": 21,
+  "group": "liu",
+  "roles": [
+   "Co-author"
+  ],
+  "credit": [],
+  "skills": [],
+  "theme": "geo",
+  "theme2": [],
+  "hook": "Cyanidiales red algae as Pb biosorbents (298 mg/g).",
+  "lead": false,
+  "wiki": null
+ },
+ {
+  "id": 11,
+  "year": 2020,
+  "title": "Preferential phosphate sorption and Al substitution on goethite",
+  "authors": [
+   "Liang-Ching Hsu",
+   "Yu-Min Tzou",
+   "Mon-Shu Ho",
+   "Chandrasekar Sivakumar",
+   "Yen-Lin Cho",
+   "Wen-Hui Li",
+   "Po-Neng Chiang",
+   "Heng Yi Teah",
+   "Yu-Ting Liu"
+  ],
+  "tpos": 8,
+  "journal": "Environmental Science: Nano",
+  "vol": "7",
+  "page": "3497-3508",
+  "doi": "10.1039/c9en01435g",
+  "cites": 23,
+  "group": "liu",
+  "roles": [
+   "Co-author"
+  ],
+  "credit": [],
+  "skills": [],
+  "theme": "geo",
+  "theme2": [],
+  "hook": "Al substitution boosts phosphate sorption on goethite (135 → 584 mmol/kg).",
+  "lead": false,
+  "wiki": null
+ },
+ {
+  "id": 10,
+  "year": 2019,
+  "title": "Adsorption mechanisms of chromate and phosphate on hydrotalcite: A combination of macroscopic and spectroscopic studies",
+  "authors": [
+   "Liang-Ching Hsu",
+   "Yu-Min Tzou",
+   "Po-Neng Chiang",
+   "Wei-Min Fu",
+   "Ming-Kuang Wang",
+   "Heng Yi Teah",
+   "Yu-Ting Liu"
+  ],
+  "tpos": 6,
+  "journal": "Environmental Pollution",
+  "vol": "247",
+  "page": "180-187",
+  "doi": "10.1016/j.envpol.2019.01.012",
+  "cites": 38,
+  "group": "liu",
+  "roles": [
+   "Co-author"
+  ],
+  "credit": [],
+  "skills": [],
+  "theme": "geo",
+  "theme2": [],
+  "hook": "Chromate versus phosphate adsorption mechanisms on hydrotalcite.",
+  "lead": false,
+  "wiki": null
+ },
+ {
+  "id": 27,
+  "year": 2019,
+  "title": "Incorporating External Effects into Project Sustainability Assessments: The Case of a Green Campus Initiative Based on a Solar PV System",
+  "authors": [
+   "Heng Shue Teah",
+   "Qinyu Yang",
+   "Motoharu Onuki",
+   "Heng Yi Teah"
+  ],
+  "tpos": 4,
+  "journal": "Sustainability",
+  "vol": "11",
+  "page": "5786",
+  "doi": "10.3390/su11205786",
+  "cites": 24,
+  "group": "core",
+  "roles": [
+   "Corresponding",
+   "Last author"
+  ],
+  "credit": [
+   "Conceptualization",
+   "Methodology",
+   "Supervision",
+   "Funding Acquisition"
+  ],
+  "skills": [
+   "lca",
+   "tea",
+   "lcsa",
+   "policy"
+  ],
+  "theme": "energy",
+  "theme2": [],
+  "hook": "Green-campus PV at UTokyo Kashiwa: 31% self-sufficiency, 27% less GHG, 12.9-year payback, plus emergency power for neighbours.",
+  "lead": true,
+  "wiki": "2019-teah-hs-green-campus-pv"
+ },
+ {
+  "id": 3,
+  "year": 2019,
+  "title": "Removal and simultaneous reduction of Cr(VI) by organo-Fe(III) composites produced during coprecipitation and coagulation processes",
+  "authors": [
+   "Kai-Yue Chen",
+   "Yu-Min Tzou",
+   "Ya-Ting Chan",
+   "Jeng-Jzung Wu",
+   "Heng-Yi Teah",
+   "Yu-Ting Liu"
+  ],
+  "tpos": 5,
+  "journal": "Journal of Hazardous Materials",
+  "vol": "376",
+  "page": "12-20",
+  "doi": "10.1016/j.jhazmat.2019.04.055",
+  "cites": 53,
+  "group": "liu",
+  "roles": [
+   "Co-author"
+  ],
+  "credit": [],
+  "skills": [],
+  "theme": "geo",
+  "theme2": [],
+  "hook": "Organo-Fe(III) composites that remove and reduce Cr(VI), up to 51.8 mg/g.",
+  "lead": false,
+  "wiki": null
+ },
+ {
+  "id": 32,
+  "year": 2019,
+  "title": "Use 3-D tomography to reveal structural modification of bentonite-enriched clay by nonionic surfactants: Application of organo-clay composites to detoxify aflatoxin B1 in chickens",
+  "authors": [
+   "Yu-Min Tzou",
+   "Ya-Ting Chan",
+   "Shuen-Ei Chen",
+   "Chun-Chieh Wang",
+   "Po-Neng Chiang",
+   "Heng Yi Teah",
+   "Jui-Ting Hung",
+   "Jeng-Jzung Wu",
+   "Yu-Ting Liu"
+  ],
+  "tpos": 6,
+  "journal": "Journal of Hazardous Materials",
+  "vol": "375",
+  "page": "312-319",
+  "doi": "10.1016/j.jhazmat.2019.04.084",
+  "cites": 19,
+  "group": "liu",
+  "roles": [
+   "Co-author"
+  ],
+  "credit": [],
+  "skills": [],
+  "theme": "geo",
+  "theme2": [],
+  "hook": "3-D X-ray tomography of surfactant-modified clay that detoxifies aflatoxin B1 in chicken feed.",
+  "lead": false,
+  "wiki": null
+ },
+ {
+  "id": 21,
+  "year": 2017,
+  "title": "Life cycle assessment of palm-derived biodiesel in Taiwan",
+  "authors": [
+   "Sumit Maharjan",
+   "Wei-Cheng Wang",
+   "Heng Yi Teah"
+  ],
+  "tpos": 3,
+  "journal": "Clean Technologies and Environmental Policy",
+  "vol": "19",
+  "page": "959-969",
+  "doi": "10.1007/s10098-016-1290-0",
+  "cites": 11,
+  "group": "core",
+  "roles": [
+   "Last author"
+  ],
+  "credit": [],
+  "skills": [
+   "lca"
+  ],
+  "theme": "bio",
+  "theme2": [],
+  "hook": "Palm biodiesel from Malaysia to Taiwan: −28.29 kg CO2e and +23.71 MJ per kg, accounting for land-use change and POME.",
+  "lead": false,
+  "wiki": "2017-maharjan-palm-biodiesel-taiwan"
+ },
+ {
+  "id": 33,
+  "year": 2017,
+  "title": "Life cycle assessment of small-scale horizontal axis wind turbines in Taiwan",
+  "authors": [
+   "Wei-Cheng Wang",
+   "Heng-Yi Teah"
+  ],
+  "tpos": 2,
+  "journal": "Journal of Cleaner Production",
+  "vol": "141",
+  "page": "492-501",
+  "doi": "10.1016/j.jclepro.2016.09.128",
+  "cites": 50,
+  "group": "core",
+  "roles": [
+   "Last author"
+  ],
+  "credit": [],
+  "skills": [
+   "lca"
+  ],
+  "theme": "energy",
+  "theme2": [],
+  "hook": "Small horizontal-axis wind turbines in Tainan: 160.9-year energy payback, a caution on siting small wind.",
+  "lead": false,
+  "wiki": "2017-wang-small-wind-turbine-taiwan"
+ },
+ {
+  "id": 25,
+  "year": 2017,
+  "title": "Support Phosphorus Recycling Policy with Social Life Cycle Assessment: A Case of Japan",
+  "authors": [
+   "Heng Yi Teah",
+   "Motoharu Onuki"
+  ],
+  "tpos": 1,
+  "journal": "Sustainability",
+  "vol": "9",
+  "page": "1223",
+  "doi": "10.3390/su9071223",
+  "cites": 28,
+  "group": "core",
+  "roles": [
+   "First author",
+   "Corresponding"
+  ],
+  "credit": [
+   "conceived and designed the research",
+   "collected and analyzed the data",
+   "wrote the paper"
+  ],
+  "skills": [
+   "slca",
+   "mfa",
+   "policy"
+  ],
+  "theme": "circ",
+  "theme2": [],
+  "hook": "An early S-LCA of phosphorus recycling policy in Japan: recycling substitutes only ~15% of phosphate rock, so social-risk relief is limited.",
+  "lead": true,
+  "wiki": "2017-teah-phosphorus-recycling-slca"
+ },
+ {
+  "id": 9,
+  "year": 2016,
+  "title": "Accumulation of heavy metals and trace elements in fluvial sediments received effluents from traditional and semiconductor industries",
+  "authors": [
+   "Liang-Ching Hsu",
+   "Ching-Yi Huang",
+   "Yen-Hsun Chuang",
+   "Ho-Wen Chen",
+   "Ya-Ting Chan",
+   "Heng Yi Teah",
+   "Tsan-Yao Chen",
+   "Chiung-Fen Chang",
+   "Yu-Ting Liu",
+   "Yu-Min Tzou"
+  ],
+  "tpos": 6,
+  "journal": "Scientific Reports",
+  "vol": "6",
+  "page": "34250",
+  "doi": "10.1038/srep34250",
+  "cites": 89,
+  "group": "liu",
+  "roles": [
+   "Co-author"
+  ],
+  "credit": [
+   "performed and interpreted XAS analysis",
+   "contributed to discussion of results and edited manuscript"
+  ],
+  "skills": [],
+  "theme": "geo",
+  "theme2": [],
+  "hook": "Heavy metals and Se speciation in river sediments receiving semiconductor effluents, Taiwan.",
+  "lead": false,
+  "wiki": null
+ },
+ {
+  "id": 41,
+  "year": 2016,
+  "title": "Assessment of Downscaling Planetary Boundaries to Semi-Arid Ecosystems with a Local Perception: A Case Study in the Middle Reaches of Heihe River",
+  "authors": [
+   "Heng Yi Teah",
+   "Tomohiro Akiyama",
+   "Ricardo San Carlos",
+   "Orlando Vargas Rayo",
+   "Yu Ting Joanne Khew",
+   "Sijia Zhao",
+   "Lingfeng Zheng",
+   "Motoharu Onuki"
+  ],
+  "tpos": 1,
+  "journal": "Sustainability",
+  "vol": "8",
+  "page": "1233",
+  "doi": "10.3390/su8121233",
+  "cites": 23,
+  "group": "core",
+  "roles": [
+   "First author",
+   "Corresponding"
+  ],
+  "credit": [
+   "conceived and designed the project",
+   "performed the field survey",
+   "analyzed the data",
+   "wrote the paper"
+  ],
+  "skills": [
+   "pb",
+   "part"
+  ],
+  "theme": "land",
+  "theme2": [],
+  "hook": "Downscales planetary boundaries to the Heihe River basin, NW China: freshwater use and biogeochemical flows exceed the regional safe operating space.",
+  "lead": true,
+  "wiki": "2016-teah-planetary-boundaries-heihe"
+ },
+ {
+  "id": 2,
+  "year": 2016,
+  "title": "Stabilization of Natural Organic Matter by Short-Range-Order Iron Hydroxides",
+  "authors": [
+   "Kai-Yue Chen",
+   "Tsan-Yao Chen",
+   "Ya-Ting Chan",
+   "Ching-Yun Cheng",
+   "Yu-Min Tzou",
+   "Yu-Ting Liu",
+   "Heng-Yi Teah"
+  ],
+  "tpos": 7,
+  "journal": "Environmental Science & Technology",
+  "vol": "50",
+  "page": "12612-12620",
+  "doi": "10.1021/acs.est.6b02793",
+  "cites": 115,
+  "group": "liu",
+  "roles": [
+   "Co-author"
+  ],
+  "credit": [],
+  "skills": [],
+  "theme": "geo",
+  "theme2": [],
+  "hook": "How short-range-order iron hydroxides stabilise natural organic matter in Fe–C coprecipitates.",
+  "lead": false,
+  "wiki": null
+ },
+ {
+  "id": 26,
+  "year": 2015,
+  "title": "Experiential Knowledge Complements an LCA-Based Decision Support Framework",
+  "authors": [
+   "Heng Yi Teah",
+   "Yasuhiro Fukushima",
+   "Motoharu Onuki"
+  ],
+  "tpos": 1,
+  "journal": "Sustainability",
+  "vol": "7",
+  "page": "12386-12401",
+  "doi": "10.3390/su70912386",
+  "cites": 5,
+  "group": "core",
+  "roles": [
+   "First author",
+   "Corresponding"
+  ],
+  "credit": [
+   "conceived and designed the research",
+   "performed the data collection",
+   "analyzed the data",
+   "wrote the paper"
+  ],
+  "skills": [
+   "lca",
+   "part",
+   "tea"
+  ],
+  "theme": "land",
+  "theme2": [],
+  "hook": "Pairs a Taiwanese shrimp farmer's trial-and-error knowledge with LCA to find feed and bacteria strategies that raise returns and cut GHG.",
+  "lead": true,
+  "wiki": "2015-teah-experiential-knowledge-lca"
+ }
+]

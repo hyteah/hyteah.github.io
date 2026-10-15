@@ -1,0 +1,28 @@
+{
+  "name": "Heng Yi Teah",
+  "short_name": "Teah",
+  "role": "Sustainability scientist · life cycle systems analyst · consultant",
+  "tagline": "I check whether green tech is really green.",
+  "hero_sub": "I model the environmental, economic and social footprints of technologies, from battery chemistries still at the lab bench to palm-oil mill effluent turned into electricity, so that researchers, companies and policymakers can choose well before lock-in. Increasingly, I build AI-assisted tools so others can run these analyses too.",
+  "affiliations": [
+    {"name": "Presidential Endowed Chair for “Platinum Society”, The University of Tokyo", "url": "https://www.u-tokyo.ac.jp/", "period": "2023 – now"},
+    {"name": "Waseda Research Institute for Science and Engineering", "url": "https://www.waseda.jp/inst/wise/", "period": "2019 – 2026"}
+  ],
+  "email": "teah@platinum.u-tokyo.ac.jp",
+  "location": "Tokyo, Japan",
+  "base_url": "https://hengyiteah.com",
+  "links": {
+    "scholar": null,
+    "orcid": null,
+    "linkedin": null,
+    "github": null,
+    "youtube": null,
+    "researchgate": null
+  },
+  "keywords": ["life cycle assessment", "prospective LCA", "social LCA", "PSILCA", "techno-economic analysis", "system dynamics", "battery sustainability", "emerging technology assessment", "AI for sustainability", "circular economy"],
+  "offer": [
+    {"title": "Prospective LCA for your new material or process", "text": "You have a lab-scale chemistry, a pilot line or a product concept. I build the life cycle inventory from your data, scale it to industrial conditions and tell you which design levers move the footprint, before the process is locked in.", "for": "Materials, chemistry and battery groups · deep-tech startups · corporate R&D"},
+    {"title": "Social and sustainability screening of a supply chain", "text": "Where are the social hotspots in your battery, biomass or mineral supply chain, and which of them are real harm rather than database artefacts? Database-driven S-LCA with PSILCA and the Social Hotspots Database, interpreted with care.", "for": "Procurement and ESG teams · development agencies · policy units"},
+    {"title": "AI-assisted assessment workflows and tools", "text": "Turn a one-off study into a reusable tool: Python and Streamlit apps, LLM-assisted inventory building, scale-up calculators and dashboards your team can run without me.", "for": "Research groups · consultancies · platforms that need LCA inside their product"}
+  ]
+}
