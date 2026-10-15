@@ -10,6 +10,9 @@ import json
 import re
 import shutil
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from icons import ICONS, svg as icon_svg
 
 ROOT = Path(__file__).resolve().parent
 DIST = ROOT / "dist"
@@ -373,8 +376,9 @@ def paper_row(p, show_hook=True):
     tool = TOOL_BY_PAPER.get(p["slug"])
     toolhtml = f' <a class="badge badge-tool" href="/tools/{tool["slug"]}/">Tool</a>' if tool else ""
     chips = "".join(skill_chip(k) for k in p["skills"]) if p["group"] == "core" else ""
+    tcol = THEMES.get(p["theme"], {}).get("col", "#8f9aa6")
     return f"""<li class="pub" {data}>
-  <div class="pub-year mono">{p["year"]}</div>
+  <div class="pub-left"><span class="ico-box" style="--c:{tcol}">{icon_svg(p.get("icon", "flask"))}</span><span class="pub-year mono">{p["year"]}</span></div>
   <div class="pub-body">
     <a class="pub-title" href="{p["url"]}">{esc(p["title"])}</a>
     <div class="pub-meta">{fmt_authors(p, short=True)} · <em>{venue}</em> {cites}</div>
@@ -496,7 +500,7 @@ def build_home():
     for h in META["highlights"]:
         p = PUB_BY_ID[h["id"]]
         hl.append(f"""<a class="card hl reveal" href="{p['url']}" style="--c:{THEMES.get(p['theme'],{}).get('col','#0f7a5c')}">
-  <div class="hl-big">{esc(h['big'])}</div>
+  <div class="hl-top"><span class="ico-box" style="--c:{THEMES.get(p['theme'],{}).get('col','#8f9aa6')}">{icon_svg(p.get('icon', 'flask'))}</span><div class="hl-big">{esc(h['big'])}</div></div>
   <p class="hl-why">{esc(h['why'])}</p>
   <div class="hl-src">{esc(p['journal'])} · {p['year']}</div>
 </a>""")
@@ -576,6 +580,7 @@ def build_papers():
             venue += f', {esc(p["page"])}'
         body = f"""<article class="sec"><div class="wrap narrow">
   <p class="crumbs"><a href="/papers/">Papers</a> / {p['year']}</p>
+  <span class="ico-box ico-lg" style="--c:{THEMES.get(p['theme'], {}).get('col', '#8f9aa6')}">{icon_svg(p.get('icon', 'flask'))}</span>
   <h1 class="paper-h1">{esc(p['title'])}</h1>
   {hook}
   <div class="paper-meta">
@@ -765,6 +770,17 @@ def build_wiki():
             emit(f"/wiki/{k}/", v["t"], body, d[:300], cls="has-wiki")
 
 
+def build_icons():
+    used = {}
+    for p in PUBS:
+        used.setdefault(p.get("icon"), []).append(p)
+    tiles = "".join(
+        f'<div class="ico-tile"><span class="ico-box ico-md">{icon_svg(k)}</span><div class="mono small">{k}</div><div class="muted small">{len(used.get(k, []))} paper{"s" if len(used.get(k, [])) != 1 else ""}</div></div>'
+        for k in ICONS)
+    body = f'<section class="sec"><div class="wrap"><div class="page-head"><h1>Icon library</h1><p class="lead">{len(ICONS)} flat icons used on paper rows, paper pages and highlight cards. Maintained in <code>icons.py</code>; each paper picks one by name in <code>data/publications.json</code>.</p></div><div class="ico-grid">{tiles}</div></div></section>'
+    write(page_path("/icons/"), shell("Icon library", body, "Icon library for the site.", "/icons/", noindex=True))
+
+
 def build_misc():
     body = '<section class="sec"><div class="wrap narrow"><h1>Page not found</h1><p class="lead">That page does not exist. Try the <a href="/">home page</a>, the <a href="/papers/">papers</a> or the <a href="/wiki/">wiki</a>.</p></div></section>'
     write("404.html", shell("Not found", body, "Page not found", "/404.html", noindex=True))
@@ -792,6 +808,7 @@ def main():
     build_writing_videos()
     build_pages()
     build_wiki()
+    build_icons()
     build_misc()
     print(f"built {len(SITEMAP)} pages into {DIST}")
 

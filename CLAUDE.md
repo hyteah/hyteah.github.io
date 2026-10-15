@@ -22,6 +22,7 @@ and describe what changed in plain words. Never commit `dist/`.
 | Videos | `content/videos.json` | `youtube_id` null → placeholder tile. Set `channel_url` when known. |
 | About, Work with me, Join me | `content/pages/*.md` | Front matter `title`, `description`. Minimal Markdown (headings, lists, bold, links). `{{email}}` expands. |
 | Portrait | `static/img/portrait.jpg` | 4:5 ratio, ~1000px wide. Absent → monogram placeholder is shown. |
+| Paper icons | `icons.py` | Flat 64×64 SVG icons keyed by name; each paper picks one via `icon` in `data/publications.json`. Preview all at `/icons/` (not indexed). Add a new icon by adding an entry; use the palette names in braces. |
 | Styles, scripts | `static/css/style.css`, `static/js/main.js` | Design tokens at the top of the CSS. Light and dark themes. |
 
 ## Common tasks

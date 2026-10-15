@@ -184,6 +184,18 @@ a.card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:va
 .hm-cell[data-tip]:hover::after{content:attr(data-tip);position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);font:500 .75rem/1.3 var(--font);padding:7px 10px;border-radius:8px;white-space:nowrap;z-index:5;pointer-events:none}
 @media (max-width:760px){.heatmap{grid-template-columns:120px repeat(var(--ncol),64px)}.hm-name{display:none}.hm-col span:last-child{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.hm-cell[data-tip]:hover::after{display:none}}
 
+/* ---------- icons ---------- */
+.icon{width:100%;height:100%;display:block}
+.ico-box{display:inline-grid;place-items:center;width:48px;height:48px;padding:7px;border-radius:12px;background:color-mix(in srgb,var(--c,var(--accent)) 10%,var(--surface));border:1px solid color-mix(in srgb,var(--c,var(--accent)) 22%,var(--rule));flex:none}
+.ico-md{width:72px;height:72px;padding:10px;border-radius:16px}
+.ico-lg{width:88px;height:88px;padding:12px;border-radius:20px;margin-bottom:18px}
+.ico-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:14px}
+.ico-tile{text-align:center;padding:14px 8px;border:1px solid var(--rule);border-radius:var(--radius);background:var(--card)}
+.ico-tile .ico-box{margin-bottom:8px}
+.hl-top{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.hl-top .hl-big{margin-bottom:0}
+.pub-left{display:flex;flex-direction:column;align-items:center;gap:6px}
+
 /* ---------- papers ---------- */
 .filters{background:var(--surface);border:1px solid var(--rule);border-radius:var(--radius);padding:14px 18px;margin-bottom:28px;position:sticky;top:72px;z-index:5}
 .f-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:5px 0}
@@ -191,10 +203,10 @@ a.card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:va
 .chip-clear{border-style:dashed}
 .f-count{margin-left:auto}
 .pubs{list-style:none;padding:0;margin:0}
-.pub{display:grid;grid-template-columns:64px 1fr;gap:16px;padding:20px 0;border-top:1px solid var(--rule)}
+.pub{display:grid;grid-template-columns:56px 1fr;gap:18px;padding:20px 0;border-top:1px solid var(--rule)}
 .pub:first-child{border-top:0}
 .pub.hide{display:none}
-.pub-year{color:var(--muted);font-size:.85rem;padding-top:4px}
+.pub-year{color:var(--muted);font-size:.78rem}
 .pub-title{font-family:var(--display);font-weight:600;font-size:1.08rem;letter-spacing:-.01em;line-height:1.3;display:block}
 .pub-title:hover{color:var(--accent-ink)}
 .pub-meta{color:var(--muted);font-size:.9rem;margin-top:6px}
@@ -202,7 +214,7 @@ a.card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:va
 .hook{margin:8px 0 0;font-size:.95rem;max-width:72ch}
 .pub-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;align-items:center}
 .pubs-liu .pub-title{font-size:1rem;font-weight:500}
-@media (max-width:640px){.pub{grid-template-columns:1fr;gap:4px}.filters{position:static}.f-lab{width:100%}}
+@media (max-width:640px){.pub{grid-template-columns:48px 1fr;gap:12px}.pub-left .ico-box{width:44px;height:44px;padding:6px}.filters{position:static}.f-lab{width:100%}}
 .paper-h1{font-size:clamp(1.7rem,3.6vw,2.5rem)}
 .paper-meta{border:1px solid var(--rule);border-radius:var(--radius);padding:18px 22px;background:var(--surface);margin:1.5em 0}
 .paper-meta p{margin:.35em 0}

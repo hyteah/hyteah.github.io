@@ -32,7 +32,8 @@
   "theme2": [],
   "hook": "Amine-functionalised oyster-shell waste for Cr(VI) removal and phosphate recovery.",
   "lead": false,
-  "wiki": null
+  "wiki": null,
+  "icon": "oyster"
  },
  {
   "id": 31,
@@ -64,7 +65,8 @@
   "theme2": [],
   "hook": "Unpacks the mrh-eq metric: worker-hour weighting conflates social harm with low productivity. Social hotspots call for engagement, not divestment.",
   "lead": true,
-  "wiki": "2026-teah-mrh-eq-metric"
+  "wiki": "2026-teah-mrh-eq-metric",
+  "icon": "hourglass"
  },
  {
   "id": 43,
@@ -111,7 +113,8 @@
   ],
   "hook": "POME biogas electricity in Malaysia: allocation swings carbon intensity from 4.57 (mass) to 0.52 kg CO2e/kWh (economic); −3.8 net with avoided methane.",
   "lead": true,
-  "wiki": "2026-teah-hs-pome-economic-allocation"
+  "wiki": "2026-teah-hs-pome-economic-allocation",
+  "icon": "drop"
  },
  {
   "id": 40,
@@ -149,7 +152,8 @@
   "hook": "Electrode-free, microbe-driven lithium intercalation recovers >95% of Li from seawater in hours; TEA/LCA shows a cost-competitive route with less brine loss.",
   "lead": false,
   "note": "Preprint: Research Square, 2024 (doi:10.21203/rs.3.rs-5160500/v1)",
-  "wiki": "2026-shimokawa-seawater-lithium-recovery"
+  "wiki": "2026-shimokawa-seawater-lithium-recovery",
+  "icon": "microbe"
  },
  {
   "id": 35,
@@ -191,7 +195,8 @@
   ],
   "hook": "Japan's used-vehicle exports: without destination recycling they are net climate burdens, ~8,400 kg CO2e per vehicle worse than recycling at home.",
   "lead": true,
-  "wiki": "2026-yang-used-vehicle-exports"
+  "wiki": "2026-yang-used-vehicle-exports",
+  "icon": "ship"
  },
  {
   "id": 5,
@@ -229,7 +234,8 @@
   "theme2": [],
   "hook": "A dynamic sustainable business model for phosphogypsum recycling in Guiyang, China, charting a phased shift from government-led to market-led by 2035.",
   "lead": false,
-  "wiki": "2026-cui-phosphogypsum-business-model"
+  "wiki": "2026-cui-phosphogypsum-business-model",
+  "icon": "gypsum"
  },
  {
   "id": 20,
@@ -266,7 +272,8 @@
   "theme2": [],
   "hook": "A performance-based functional unit (per kAh of delivered lifetime capacity) for SiO/C anodes: they match graphite only at 94% capacity over 1,300 cycles.",
   "lead": false,
-  "wiki": "2026-mae-sio-c-anode-performance-lca"
+  "wiki": "2026-mae-sio-c-anode-performance-lca",
+  "icon": "anode"
  },
  {
   "id": 7,
@@ -303,7 +310,8 @@
   "theme2": [],
   "hook": "FM2-CF, a 100-year backcasting model of Japan's forest transition linking age classes, roundwood supply and CO2 fixation by prefecture.",
   "lead": false,
-  "wiki": "2026-han-forest-transition-backcasting"
+  "wiki": "2026-han-forest-transition-backcasting",
+  "icon": "forest"
  },
  {
   "id": 39,
@@ -341,7 +349,8 @@
   "theme2": [],
   "hook": "Soil-order-stratified pedotransfer functions for particulate and mineral-associated soil carbon in Taiwan.",
   "lead": false,
-  "wiki": null
+  "wiki": null,
+  "icon": "soil"
  },
  {
   "id": 44,
@@ -376,7 +385,8 @@
   "theme2": [],
   "hook": "Fe(II) bio-oxidation by Cyanidiophyceae to enhance As(III) removal.",
   "lead": false,
-  "wiki": null
+  "wiki": null,
+  "icon": "algae"
  },
  {
   "id": 23,
@@ -413,7 +423,8 @@
   ],
   "hook": "Regenerated graphite from spent Li-ion batteries recovers 325–338 mAh/g after 150 cycles; LCA compares the regeneration routes.",
   "lead": false,
-  "wiki": "2025-natarajan-graphite-regeneration"
+  "wiki": "2025-natarajan-graphite-regeneration",
+  "icon": "graphite"
  },
  {
   "id": 30,
@@ -450,7 +461,8 @@
   ],
   "hook": "Recycled EV-battery materials carry lower social risk than virgin imports, unless recycling moves to countries such as Pakistan. Also proposes fixes to PSILCA.",
   "lead": true,
-  "wiki": "2025-teah-psilca-improvement"
+  "wiki": "2025-teah-psilca-improvement",
+  "icon": "people"
  },
  {
   "id": 34,
@@ -492,7 +504,8 @@
   ],
   "hook": "LCA + TEA of chlorine-free nanocellulose routes: CNF-AP is the greenest and CNF-HPAC the most cost-effective at scale.",
   "lead": true,
-  "wiki": "2025-wong-nanocellulose-lca-tea"
+  "wiki": "2025-wong-nanocellulose-lca-tea",
+  "icon": "fiber"
  },
  {
   "id": 24,
@@ -524,7 +537,8 @@
   "theme2": [],
   "hook": "Process-design-based LCA of chemical sugar synthesis via formaldehyde (incl. CO2 utilisation), with gains in eutrophication, land and water over crop sugar.",
   "lead": false,
-  "wiki": "2025-tabata-chemical-sugar-lca"
+  "wiki": "2025-tabata-chemical-sugar-lca",
+  "icon": "sugar"
  },
  {
   "id": 6,
@@ -561,7 +575,8 @@
   "theme2": [],
   "hook": "Prospective LCA of silver nanoparticle synthesis: one-pot biological reduction with secondary silver reaches 472–534 kg CO2e/kg at industrial scale, below chemical routes.",
   "lead": true,
-  "wiki": "2025-han-silver-nanoparticle-plca"
+  "wiki": "2025-han-silver-nanoparticle-plca",
+  "icon": "silvernp"
  },
  {
   "id": 8,
@@ -593,7 +608,8 @@
   "theme2": [],
   "hook": "Perspective on material defossilization: chemicals emit ~935 Mt CO2e a year, and Malaysia's biomass base positions it for a bio-based transition.",
   "lead": true,
-  "wiki": "2025-hoo-defossilization-malaysia"
+  "wiki": "2025-hoo-defossilization-malaysia",
+  "icon": "defossil"
  },
  {
   "id": 4,
@@ -639,7 +655,8 @@
   ],
   "hook": "System-dynamics business models for spent EV batteries in Japan: a circular industry can work without subsidies if stakeholders share community interests.",
   "lead": false,
-  "wiki": "2024-cui-lib-recycling-system-dynamics"
+  "wiki": "2024-cui-lib-recycling-system-dynamics",
+  "icon": "batteryrecycle"
  },
  {
   "id": 42,
@@ -678,7 +695,8 @@
   "theme2": [],
   "hook": "Li-S batteries with CNT hosts can reach 78 kg CO2e/kWh, 20% below graphite-NMC, with 26–79% lower toxicity and acidification.",
   "lead": true,
-  "wiki": "2024-teah-lithium-sulfur-battery-lca"
+  "wiki": "2024-teah-lithium-sulfur-battery-lca",
+  "icon": "cell"
  },
  {
   "id": 29,
@@ -712,7 +730,8 @@
   "hook": "Three PSILCA screening modes for PbA, NMC and LFP storage batteries: LFP carries the lowest social risk, PbA the highest.",
   "lead": true,
   "url": "https://hal.science/hal-04770584",
-  "wiki": "2024-teah-ess-social-hotspots"
+  "wiki": "2024-teah-ess-social-hotspots",
+  "icon": "ess"
  },
  {
   "id": 12,
@@ -745,7 +764,8 @@
   "theme2": [],
   "hook": "Thiol-functionalised black carbon from rice straw for Cr(VI) removal.",
   "lead": false,
-  "wiki": null
+  "wiki": null,
+  "icon": "sorbent"
  },
  {
   "id": 1,
@@ -786,7 +806,8 @@
   ],
   "hook": "Projected India's EV battery waste to 2050: lead-acid waste peaks in 2027 while lithium-ion waste outgrows today's recycling capacity.",
   "lead": true,
-  "wiki": "2023-asokan-india-ev-ewaste"
+  "wiki": "2023-asokan-india-ev-ewaste",
+  "icon": "evcar"
  },
  {
   "id": 18,
@@ -818,7 +839,8 @@
   "theme2": [],
   "hook": "Molten-salt AlCoCrFeNi high-entropy alloy powder at 125 kg CO2e/kg, at least 54% below the dealloying route.",
   "lead": true,
-  "wiki": "2023-kobayashi-hea-alcocrfeni-molten-salt"
+  "wiki": "2023-kobayashi-hea-alcocrfeni-molten-salt",
+  "icon": "alloy"
  },
  {
   "id": 19,
@@ -850,7 +872,8 @@
   "theme2": [],
   "hook": "Mg–Fe layered double hydroxide–biopolymer hybrids as slow-release phosphorus fertilisers.",
   "lead": false,
-  "wiki": null
+  "wiki": null,
+  "icon": "layers"
  },
  {
   "id": 36,
@@ -886,7 +909,8 @@
   "theme2": [],
   "hook": "Crude-glycerol pretreatment lifts levoglucosan yield from bagasse pyrolysis to 44.4%, with lower impacts than acid pretreatment.",
   "lead": false,
-  "wiki": "2023-zhang-crude-glycerol-saccharification"
+  "wiki": "2023-zhang-crude-glycerol-saccharification",
+  "icon": "sugarcane"
  },
  {
   "id": 17,
@@ -918,7 +942,8 @@
   "theme2": [],
   "hook": "Molten-salt synthesis of the high-entropy alloy CrMnFeCoNi: better catalysis and 20% lower life cycle GHG (121 kg CO2e/kg) than etching.",
   "lead": true,
-  "wiki": "2022-kobayashi-hea-crmnfeconi-molten-salt"
+  "wiki": "2022-kobayashi-hea-crmnfeconi-molten-salt",
+  "icon": "crucible"
  },
  {
   "id": 37,
@@ -950,7 +975,8 @@
   "theme2": [],
   "hook": "Removing thallium with aluminium beverage-can waste (up to 99.8%).",
   "lead": false,
-  "wiki": null
+  "wiki": null,
+  "icon": "can"
  },
  {
   "id": 14,
@@ -983,7 +1009,8 @@
   "hook": "A low-temperature (600 °C) molten-salt route to layered intermetallic TiFe nanostructures for hydrogen storage, screened with LCA.",
   "lead": false,
   "note": "ESI also on file",
-  "wiki": "2021-kobayashi-tife-nanostructures"
+  "wiki": "2021-kobayashi-tife-nanostructures",
+  "icon": "nanocrystal"
  },
  {
   "id": 16,
@@ -1018,7 +1045,8 @@
   "theme2": [],
   "hook": "Chemical synthesis of high-surface-area FeAl particles (88 m²/g) at 566 MJ and 41 kg CO2e per kg product.",
   "lead": false,
-  "wiki": "2021-kobayashi-feal-cah2-synthesis"
+  "wiki": "2021-kobayashi-feal-cah2-synthesis",
+  "icon": "particles"
  },
  {
   "id": 28,
@@ -1052,7 +1080,8 @@
   "theme2": [],
   "hook": "Life cycle GHG of long, pure CNTs: 28.55 (on-substrate CVD) down to 0.48 kg CO2e/g (fluidized bed), approaching carbon fibre at industrial scale.",
   "lead": true,
-  "wiki": "2020-teah-cnt-cvd-ghg"
+  "wiki": "2020-teah-cnt-cvd-ghg",
+  "icon": "nanotube"
  },
  {
   "id": 38,
@@ -1085,7 +1114,8 @@
   "theme2": [],
   "hook": "Cyanidiales red algae as Pb biosorbents (298 mg/g).",
   "lead": false,
-  "wiki": null
+  "wiki": null,
+  "icon": "algae"
  },
  {
   "id": 11,
@@ -1118,7 +1148,8 @@
   "theme2": [],
   "hook": "Al substitution boosts phosphate sorption on goethite (135 → 584 mmol/kg).",
   "lead": false,
-  "wiki": null
+  "wiki": null,
+  "icon": "mineral"
  },
  {
   "id": 10,
@@ -1149,7 +1180,8 @@
   "theme2": [],
   "hook": "Chromate versus phosphate adsorption mechanisms on hydrotalcite.",
   "lead": false,
-  "wiki": null
+  "wiki": null,
+  "icon": "layers"
  },
  {
   "id": 27,
@@ -1188,7 +1220,8 @@
   "theme2": [],
   "hook": "Green-campus PV at UTokyo Kashiwa: 31% self-sufficiency, 27% less GHG, 12.9-year payback, plus emergency power for neighbours.",
   "lead": true,
-  "wiki": "2019-teah-hs-green-campus-pv"
+  "wiki": "2019-teah-hs-green-campus-pv",
+  "icon": "solar"
  },
  {
   "id": 3,
@@ -1218,7 +1251,8 @@
   "theme2": [],
   "hook": "Organo-Fe(III) composites that remove and reduce Cr(VI), up to 51.8 mg/g.",
   "lead": false,
-  "wiki": null
+  "wiki": null,
+  "icon": "sorbent"
  },
  {
   "id": 32,
@@ -1251,7 +1285,8 @@
   "theme2": [],
   "hook": "3-D X-ray tomography of surfactant-modified clay that detoxifies aflatoxin B1 in chicken feed.",
   "lead": false,
-  "wiki": null
+  "wiki": null,
+  "icon": "tomography"
  },
  {
   "id": 21,
@@ -1280,7 +1315,8 @@
   "theme2": [],
   "hook": "Palm biodiesel from Malaysia to Taiwan: −28.29 kg CO2e and +23.71 MJ per kg, accounting for land-use change and POME.",
   "lead": false,
-  "wiki": "2017-maharjan-palm-biodiesel-taiwan"
+  "wiki": "2017-maharjan-palm-biodiesel-taiwan",
+  "icon": "fuelpump"
  },
  {
   "id": 33,
@@ -1308,7 +1344,8 @@
   "theme2": [],
   "hook": "Small horizontal-axis wind turbines in Tainan: 160.9-year energy payback, a caution on siting small wind.",
   "lead": false,
-  "wiki": "2017-wang-small-wind-turbine-taiwan"
+  "wiki": "2017-wang-small-wind-turbine-taiwan",
+  "icon": "turbine"
  },
  {
   "id": 25,
@@ -1343,7 +1380,8 @@
   "theme2": [],
   "hook": "An early S-LCA of phosphorus recycling policy in Japan: recycling substitutes only ~15% of phosphate rock, so social-risk relief is limited.",
   "lead": true,
-  "wiki": "2017-teah-phosphorus-recycling-slca"
+  "wiki": "2017-teah-phosphorus-recycling-slca",
+  "icon": "recyclep"
  },
  {
   "id": 9,
@@ -1380,7 +1418,8 @@
   "theme2": [],
   "hook": "Heavy metals and Se speciation in river sediments receiving semiconductor effluents, Taiwan.",
   "lead": false,
-  "wiki": null
+  "wiki": null,
+  "icon": "sediment"
  },
  {
   "id": 41,
@@ -1421,7 +1460,8 @@
   "theme2": [],
   "hook": "Downscales planetary boundaries to the Heihe River basin, NW China: freshwater use and biogeochemical flows exceed the regional safe operating space.",
   "lead": true,
-  "wiki": "2016-teah-planetary-boundaries-heihe"
+  "wiki": "2016-teah-planetary-boundaries-heihe",
+  "icon": "river"
  },
  {
   "id": 2,
@@ -1452,7 +1492,8 @@
   "theme2": [],
   "hook": "How short-range-order iron hydroxides stabilise natural organic matter in Fe–C coprecipitates.",
   "lead": false,
-  "wiki": null
+  "wiki": null,
+  "icon": "soil"
  },
  {
   "id": 26,
@@ -1489,6 +1530,7 @@
   "theme2": [],
   "hook": "Pairs a Taiwanese shrimp farmer's trial-and-error knowledge with LCA to find feed and bacteria strategies that raise returns and cut GHG.",
   "lead": true,
-  "wiki": "2015-teah-experiential-knowledge-lca"
+  "wiki": "2015-teah-experiential-knowledge-lca",
+  "icon": "shrimp"
  }
 ]
