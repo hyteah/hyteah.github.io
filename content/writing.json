@@ -1,5 +1,25 @@
-[
-  {"title": "Placeholder: Why a cheaper battery is not always a cleaner one", "outlet": "Column outlet to be added", "date": "2026-09-01", "url": null, "summary": "A plain-language column on functional units: why judging battery materials per kilogram can mislead, and what per-delivered-kWh changes.", "lang": "en"},
-  {"title": "Placeholder: Social hotspots are an invitation to engage", "outlet": "Column outlet to be added", "date": "2026-06-01", "url": null, "summary": "What database social LCA scores can and cannot tell a company about its supply chain.", "lang": "en"},
-  {"title": "Placeholder: Exporting used cars, exporting emissions?", "outlet": "Column outlet to be added", "date": "2026-03-01", "url": null, "summary": "Japan's second-hand vehicle exports and what happens to the batteries at the destination.", "lang": "en"}
-]
+{
+  "series": {
+    "name_zh": "毅论环境",
+    "name": "Yi on the Environment",
+    "outlet": "Sin Chew Daily (星洲日报), Malaysia",
+    "outlet_url": "https://www.sinchew.com.my/",
+    "since": "2023-11",
+    "intro": "A column in Sin Chew Daily, Malaysia's largest Chinese-language newspaper, on the opinion pages 言路 and 广场. It explains the environmental and energy questions behind Malaysian headlines, from electric cars and solar tariffs to carbon tax and haze, for readers who will never open a journal. The pieces are in Chinese; the English titles and summaries are my own."
+  },
+  "items": [
+    {"date": "2026-10-11", "title_zh": "碳税不宜再拖，碳信用可助减排兼获利", "title": "Stop delaying the carbon tax: carbon credits can cut emissions and pay", "summary": "Malaysia's first biomass carbon credits go to auction while the carbon tax bill keeps slipping. Without a domestic carbon price there are no local buyers, and the EU's border levy will collect what Malaysia does not.", "url": null},
+    {"date": "2026-09-12", "title_zh": "跨境烟霾是政治造成的公地悲剧", "title": "Transboundary haze is a political tragedy of the commons", "summary": "Why decades of ASEAN agreements have not stopped the annual haze: the fires are set on plantation and state land, timed with local elections, and the gains are private while the smoke is public.", "url": null},
+    {"date": "2026-02-28", "title_zh": "以碳税及碳权重塑经济诱因", "title": "Reshaping incentives with carbon tax and carbon credits", "summary": "How a carbon tax changes the 'business as usual' calculation for firms, what Singapore's rising rate teaches, and why measurement and verification decide whether the tax works at all.", "url": null},
+    {"date": "2026-01-11", "title_zh": "从黑金矿转型成碳金库", "title": "From black gold to carbon vault", "summary": "Malaysia's new carbon capture law and the plan to store Japan's CO2 in depleted oil and gas fields offshore: how capture, shipping and injection work, and what the country gains.", "url": null},
+    {"date": "2025-08-09", "title_zh": "一文看懂电费调整", "title": "The electricity tariff change, explained in one article", "summary": "What the July 2025 tariff restructuring means for a household bill, why rooftop solar owners now gain less from exporting power, and the life-cycle case for solar even so.", "url": null},
+    {"date": "2025-06-08", "title_zh": "太阳能发电为甚么如此便宜", "title": "Why solar power became so cheap", "summary": "Net energy metering, the 90 percent fall in solar costs since 2010, China's manufacturing scale and what the shrinking subsidy means for a Malaysian household thinking about panels.", "url": null},
+    {"date": "2025-04-24", "title_zh": "天然气发电，有必要吗？", "title": "Do we still need gas power?", "summary": "Gas as the flexible partner to renewables: what Germany's experience shows, why the EU calls it a transition fuel, and what the Putra Heights pipeline explosion says about public safety.", "url": null},
+    {"date": "2025-03-01", "title_zh": "把废弃物转变为飞机燃油，可行吗", "title": "Can waste become jet fuel?", "summary": "Sustainable aviation fuel from used cooking oil, palm residues and farm waste: how it works, why Southeast Asia is well placed, and what the Malaysian aviation decarbonisation blueprint asks for.", "url": null},
+    {"date": "2025-02-07", "title_zh": "用AI促进环保的化学系统工程", "title": "Using AI to make chemical engineering greener", "summary": "From a process systems engineering conference in Tokyo: how computation and AI help design cleaner chemical plants, and why Malaysian engineers trained on oil and gas should learn these tools.", "url": null},
+    {"date": "2024-12-31", "title_zh": "2025气候变化的低碳发展契机", "title": "2025: the low-carbon opportunity in climate change", "summary": "A year-end look at COP29's climate finance deal, Malaysia's emissions and its chances in semiconductors, data centres and the low-carbon industries where the money is heading.", "url": null},
+    {"date": "2024-07-27", "title_zh": "如何自私而不热坏地球", "title": "How to be selfish without overheating the planet", "summary": "Individual choices barely move global warming; policy does. Why the most effective personal act is political, and why a 'green' consumer label is not the same as a cooler planet.", "url": null},
+    {"date": "2023-12-17", "title_zh": "绿树开得出黄金叶吗", "title": "Can green trees grow golden leaves?", "summary": "After COP28: what carbon trading actually is, why Malaysia's forests are not a ready cash machine, and how additionality decides whether a credit means anything.", "url": null, "coauthor": "Heng Yang Teah"},
+    {"date": "2023-11-18", "title_zh": "改用电动车，就能转型低碳环保社会吗？", "title": "Does switching to electric cars make a low-carbon society?", "summary": "The first column. Electric cars fix tailpipe pollution, but Malaysia's grid still runs on coal and gas, so the climate benefit depends on where the electricity comes from.", "url": null, "coauthor": "Heng Yang Teah"}
+  ]
+}

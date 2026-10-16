@@ -18,7 +18,7 @@ and describe what changed in plain words. Never commit `dist/`.
 | Methods (11) and themes (6) | `data/skills.json`, `data/themes.json` | Colours, names, descriptions. The method × theme heatmap is computed from core papers. |
 | Research wiki (104 pages) | `data/wiki.json` | `{key: {g: group, t: title, h: html}}`. Pages `index` and `log` are not published. Sources pages are not published as wiki pages; their content is embedded in the matching paper page instead. |
 | Tools / apps | `content/tools.json` | `status`: `coming-soon` or `live`. Set `launch_url` (and optional `repo_url`) when live. `paper` = slug of the related paper. `cover`: `lab`, `soc` or `bio` (generated artwork) — a real screenshot can replace it later. |
-| Columns | `content/writing.json` | `url` null → shown without link. |
+| Columns | `content/writing.json` | `series` (the 毅论环境 column in Sin Chew Daily) + `items[]` with `date`, `title_zh`, `title` (English translation), `summary`, `url` (null → no link; add the sinchew.com.my URL when known), optional `coauthor`. Newspaper scans are NOT published (copyright). |
 | Videos | `content/videos.json` | `youtube_id` null → placeholder tile. Set `channel_url` when known. |
 | About, Work with me, Join me | `content/pages/*.md` | Front matter `title`, `description`. Minimal Markdown (headings, lists, bold, links). `{{email}}` expands. |
 | Portrait | `static/img/portrait.jpg` | 4:5 ratio, ~1000px wide. Absent → monogram placeholder is shown. |

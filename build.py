@@ -31,7 +31,9 @@ THEMES = load("data/themes.json")
 SKILLS = load("data/skills.json")
 WIKI = load("data/wiki.json")
 TOOLS = load("content/tools.json")
-WRITING = load("content/writing.json")
+WRITING_DATA = load("content/writing.json")
+WRITING = WRITING_DATA["items"]
+SERIES = WRITING_DATA["series"]
 VIDEOS = load("content/videos.json")
 
 BASE = site["base_url"].rstrip("/")
@@ -508,13 +510,13 @@ def build_home():
                      body=f'<div class="grid3">{"".join(hl)}</div>', more=("/papers/", f"All {META['n_all']} papers"))
 
     w_items = "".join(
-        f'<li><a href="{esc(w["url"]) if w["url"] else "/writing/"}"><span class="muted small">{esc(w["outlet"])} · {w["date"][:4]}</span><br>{esc(w["title"])}</a></li>'
+        f'<li><a href="{esc(w["url"]) if w.get("url") else "/writing/"}"><span class="muted small">{esc(SERIES["name_zh"])} · {w["date"][:4]}</span><br><span class="zh">{esc(w["title_zh"])}</span><br><span class="muted small">{esc(w["title"])}</span></a></li>'
         for w in WRITING[:3])
     v_items = "".join(
         f'<li><a href="/videos/"><span class="muted small">{v["date"][:4]}</span><br>{esc(v["title"])}</a></li>' for v in VIDEOS["videos"][:3])
-    wv_sec = section("Writing and video", "Columns and short explainers for people who will never read the papers.", body=f"""
+    wv_sec = section("Writing and video", f"A newspaper column in Sin Chew Daily, Malaysia, and short explainers, for people who will never read the papers.", body=f"""
 <div class="grid2">
-  <div class="card card-pad reveal"><h3>Columns</h3><ul class="plain">{w_items}</ul><a class="more" href="/writing/">All writing {ICON_ARROW}</a></div>
+  <div class="card card-pad reveal"><h3>{esc(SERIES["name_zh"])} · {esc(SERIES["name"])}</h3><ul class="plain">{w_items}</ul><a class="more" href="/writing/">All writing {ICON_ARROW}</a></div>
   <div class="card card-pad reveal"><h3>Videos</h3><ul class="plain">{v_items}</ul><a class="more" href="/videos/">All videos {ICON_ARROW}</a></div>
 </div>""")
 
@@ -683,13 +685,16 @@ def build_tools():
 def build_writing_videos():
     items = []
     for w in sorted(WRITING, key=lambda w: w["date"], reverse=True):
-        link = f'<a href="{esc(w["url"])}" target="_blank" rel="noopener">{esc(w["title"])}</a>' if w.get("url") else esc(w["title"])
-        items.append(f'<li class="wr reveal"><div class="mono muted small">{w["date"]}</div><div><h3>{link}</h3><p class="muted small">{esc(w["outlet"])}</p><p>{esc(w["summary"])}</p></div></li>')
+        zh = f'<a href="{esc(w["url"])}" target="_blank" rel="noopener">{esc(w["title_zh"])}</a>' if w.get("url") else esc(w["title_zh"])
+        co = f' · with {esc(w["coauthor"])}' if w.get("coauthor") else ""
+        items.append(f'<li class="wr reveal"><div class="mono muted small">{w["date"]}</div><div><h3 class="zh">{zh}</h3><p class="wr-en">{esc(w["title"])}<span class="muted small">{co}</span></p><p>{esc(w["summary"])}</p></div></li>')
     body = f"""<section class="sec"><div class="wrap narrow">
-  <div class="page-head"><h1>Writing</h1><p class="lead">Columns and essays for readers outside the field. Links go to the original outlet.</p></div>
+  <div class="page-head"><h1><span class="zh">{esc(SERIES['name_zh'])}</span> <span class="muted">·</span> {esc(SERIES['name'])}</h1>
+  <p class="lead">{esc(SERIES['intro'])}</p>
+  <p class="small muted">{len(WRITING)} columns in <a href="{esc(SERIES['outlet_url'])}" target="_blank" rel="noopener">{esc(SERIES['outlet'])}</a> since {SERIES['since'][:4]}.</p></div>
   <ul class="wr-list">{"".join(items)}</ul>
 </div></section>"""
-    emit("/writing/", "Writing", body, f"Columns and essays by {ME} on green technology, batteries, supply chains and sustainability assessment, written for a general audience.")
+    emit("/writing/", "Writing", body, f"{SERIES['name_zh']}: {ME}'s column in Sin Chew Daily, Malaysia, on electric cars, solar power, carbon tax, carbon credits, haze and the energy transition, explained for general readers.")
 
     vids = []
     for v in VIDEOS["videos"]:
