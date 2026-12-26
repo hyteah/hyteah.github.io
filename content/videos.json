@@ -3,6 +3,7 @@
   "channel_url": null,
   "intro": "Short explainers on life cycle thinking, prospective assessment of emerging technologies and the tools behind the papers.",
   "videos": [
+    {"title": "Equity-aware LCSA: people elsewhere and people later", "file": "equity-aware-lcsa.mp4", "poster": "equity-aware-lcsa.jpg", "duration": "2:41", "youtube_id": null, "date": "2026-12-21", "paper": "2026-teah-does-life-cycle-sustainability-assessment", "summary": "Does life cycle sustainability assessment measure sustainability? A short idea from a study of 43 battery assessments: a lower score can still leave out the people who bear the burden, elsewhere and later."},
     {"title": "Placeholder: What a life cycle assessment actually measures", "youtube_id": null, "date": "2026-08-01", "summary": "Six minutes on system boundaries, functional units and why the answer depends on the question."},
     {"title": "Placeholder: From lab bench to industrial footprint", "youtube_id": null, "date": "2026-05-01", "summary": "How prospective LCA scales a bench recipe to a plant."}
   ]

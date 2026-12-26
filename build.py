@@ -35,7 +35,7 @@ WRITING_DATA = load("content/writing.json")
 WRITING = WRITING_DATA["items"]
 SERIES = WRITING_DATA["series"]
 VIDEOS = load("content/videos.json")
-LIVE_VIDEOS = [v for v in VIDEOS["videos"] if v.get("youtube_id")]  # the Videos section stays hidden until there is one
+LIVE_VIDEOS = [v for v in VIDEOS["videos"] if v.get("youtube_id") or v.get("file")]  # the Videos section stays hidden until there is one
 
 BASE = site["base_url"].rstrip("/")
 ME = site["name"]
@@ -192,6 +192,7 @@ HEAT_MAX = max(v for row in HEAT.values() for v in row.values())
 YEARS = sorted({p["year"] for p in PUBS})
 GEO_COUNT = len(META["geo"])
 TOOL_BY_PAPER = {t["paper"]: t for t in TOOLS if t.get("paper")}
+VIDEO_BY_PAPER = {v["paper"]: v for v in LIVE_VIDEOS if v.get("paper")}
 
 
 def wiki_href(key):
@@ -383,6 +384,8 @@ def paper_row(p, show_hook=True):
     hook = f'<p class="hook">{esc(p["hook"])}</p>' if show_hook and p.get("hook") else ""
     tool = TOOL_BY_PAPER.get(p["slug"])
     toolhtml = f' <a class="badge badge-tool" href="/tools/{tool["slug"]}/">Tool</a>' if tool else ""
+    if p["slug"] in VIDEO_BY_PAPER:
+        toolhtml += f' <a class="badge badge-tool" href="{p["url"]}#video">Video</a>'
     chips = "".join(skill_chip(k) for k in p["skills"]) if p["group"] == "core" else ""
     tcol = THEMES.get(p["theme"], {}).get("col", "#8f9aa6")
     return f"""<li class="pub" {data}>
@@ -439,6 +442,27 @@ def cover_svg(kind, accent, title=""):
             y = 40 + i * 28
             els.append(f'<path d="M0 {y} C 100 {y-30}, 200 {y+30}, 400 {y}" stroke="{accent}" stroke-width="{2+i*.6:.1f}" fill="none" opacity="{.25+i*.1:.2f}"/>')
     return f'<svg class="cover" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="240" fill="{accent}" opacity=".08"/>{"".join(els)}</svg>'
+
+
+def video_player(v):
+    """A self-hosted file from static/video/, or a click-to-load YouTube preview."""
+    if v.get("file"):
+        return f'<video class="video" controls playsinline preload="none" poster="/video/{esc(v["poster"])}" aria-label="{esc(v["title"])}"><source src="/video/{esc(v["file"])}" type="video/mp4"><a href="/video/{esc(v["file"])}">Download the video</a></video>'
+    return f'<lite-yt class="video" data-id="{esc(v["youtube_id"])}"><a href="https://www.youtube.com/watch?v={esc(v["youtube_id"])}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/{esc(v["youtube_id"])}/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span></a></lite-yt>'
+
+
+def video_ld(v):
+    ld = {"@context": "https://schema.org", "@type": "VideoObject", "name": v["title"], "description": v["summary"],
+          "uploadDate": v["date"], "author": {"@type": "Person", "name": ME}}
+    if v.get("file"):
+        ld["contentUrl"], ld["thumbnailUrl"] = BASE + "/video/" + v["file"], BASE + "/video/" + v["poster"]
+    else:
+        ld["embedUrl"] = "https://www.youtube.com/embed/" + v["youtube_id"]
+        ld["thumbnailUrl"] = f"https://i.ytimg.com/vi/{v['youtube_id']}/hqdefault.jpg"
+    if v.get("duration"):
+        m, s = v["duration"].split(":")
+        ld["duration"] = f"PT{int(m)}M{int(s)}S"
+    return ld
 
 
 def tool_card(t):
@@ -578,6 +602,8 @@ def build_papers():
             notes = f"""<section class="notes"><h2>Notes</h2><p class="small muted">Compiled from the full text for my <a href="/wiki/">research wiki</a>. Page numbers refer to the PDF; check key numbers against the paper before quoting.</p>{wiki_body(p['wiki'])}</section>"""
         tool = TOOL_BY_PAPER.get(p["slug"])
         toolbox = f'<a class="card card-pad tool-link" href="/tools/{tool["slug"]}/"><span class="badge badge-tool">Tool</span><h3>{esc(tool["title"])}</h3><p>{esc(tool["one_liner"])}</p></a>' if tool else ""
+        vid = VIDEO_BY_PAPER.get(p["slug"])
+        video = f'<section id="video"><h2>Watch: the idea in {esc(vid.get("duration", "a few"))} minutes</h2><div class="video-frame">{video_player(vid)}</div><p class="small muted">{esc(vid["summary"])}</p></section>' if vid else ""
         related = [q for q in CORE if q is not p and q["theme"] == p["theme"]][:3]
         rel = ("<h2>Related papers</h2><ol class=\"pubs\">" + "".join(paper_row(q, show_hook=False) for q in related) + "</ol>") if related and p["group"] == "core" else ""
         hook = f'<p class="lead">{esc(p["hook"])}</p>' if p.get("hook") else ""
@@ -601,6 +627,7 @@ def build_papers():
     {credit}{note}
   </div>
   {toolbox}
+  {video}
   {notes}
   {rel}
 </div></article>"""
@@ -711,14 +738,16 @@ def build_writing_videos():
         return
     vids = []
     for v in LIVE_VIDEOS:
-        media = f'<lite-yt class="video" data-id="{esc(v["youtube_id"])}"><a href="https://www.youtube.com/watch?v={esc(v["youtube_id"])}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/{esc(v["youtube_id"])}/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span></a></lite-yt>'
-        vids.append(f'<div class="card reveal">{media}<div class="card-body"><div class="mono muted small">{v["date"]}</div><h3>{esc(v["title"])}</h3><p>{esc(v["summary"])}</p></div></div>')
+        length = f' · {esc(v["duration"])}' if v.get("duration") else ""
+        src = next((q for q in PUBS if q["slug"] == v.get("paper")), None)
+        link = f'<p><a class="more" href="{src["url"]}">Read about the paper {ICON_ARROW}</a></p>' if src else ""
+        vids.append(f'<div class="card">{video_player(v)}<div class="card-body"><div class="mono muted small">{v["date"]}{length}</div><h3>{esc(v["title"])}</h3><p>{esc(v["summary"])}</p>{link}</div></div>')
     ch = f'<a class="btn" href="{esc(VIDEOS["channel_url"])}" target="_blank" rel="noopener">Visit the channel {ICON_ARROW}</a>' if VIDEOS.get("channel_url") else ""
     body = f"""<section class="sec"><div class="wrap">
   <div class="page-head"><h1>Videos</h1><p class="lead">{esc(VIDEOS['intro'])}</p>{ch}</div>
-  <div class="grid3">{"".join(vids)}</div>
+  <div class="{"grid3" if len(vids) > 1 else "video-one"}">{"".join(vids)}</div>
 </div></section>"""
-    emit("/videos/", "Videos", body, f"Video explainers by {ME} on life cycle assessment, prospective LCA and the tools behind the research.")
+    emit("/videos/", "Videos", body, f"Video explainers by {ME} on life cycle assessment, prospective LCA and the tools behind the research.", jsonld=[video_ld(v) for v in LIVE_VIDEOS])
 
 
 def build_pages():
@@ -812,7 +841,7 @@ def main():
     if DIST.exists():
         shutil.rmtree(DIST)
     DIST.mkdir()
-    for sub in ("css", "js", "img"):
+    for sub in ("css", "js", "img", "video"):
         src = ROOT / "static" / sub
         if src.exists():
             shutil.copytree(src, DIST / sub)
