@@ -5,6 +5,7 @@ Usage:  python3 build.py            -> writes the site into dist/
 Content lives in site.json, data/*.json and content/.  See CLAUDE.md.
 """
 import datetime
+import hashlib
 import html
 import json
 import re
@@ -17,6 +18,11 @@ from icons import ICONS, svg as icon_svg
 ROOT = Path(__file__).resolve().parent
 DIST = ROOT / "dist"
 TODAY = datetime.date.today().isoformat()
+
+
+def asset(path):
+    """URL of a stylesheet or script with a content hash, so browsers never pair a new page with an old cached copy."""
+    return f"/{path}?v={hashlib.sha256((ROOT / 'static' / path).read_bytes()).hexdigest()[:8]}"
 
 
 def load(p):
@@ -292,7 +298,7 @@ def shell(title, body, desc, url, jsonld=None, cls="", noindex=False):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="{asset("css/style.css")}">
 <script>document.documentElement.classList.add('js');try{{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}}catch(e){{}}</script>
 {ld}
 </head>
@@ -330,7 +336,7 @@ def shell(title, body, desc, url, jsonld=None, cls="", noindex=False):
     </div>
   </div>
 </footer>
-<script src="/js/main.js" defer></script>
+<script src="{asset("js/main.js")}" defer></script>
 </body>
 </html>"""
 
