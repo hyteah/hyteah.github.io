@@ -1,3 +1,6 @@
 dist/
 __pycache__/
 .DS_Store
+# Newspaper scans stay on this Mac only (copyright)
+毅論環境_pdf*
+*.zip

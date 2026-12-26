@@ -88,7 +88,9 @@ def inline_md(s):
 
 def md(text):
     """Minimal Markdown: headings, paragraphs, lists, blockquotes, hr, inline bold/italic/links/code."""
-    text = text.replace("{{email}}", EMAIL)
+    for k, v in {"email": EMAIL, "n_all": META["n_all"], "n_liu": len(LIU), "cites_all": f"{META['cites_all']:,}",
+                 "h_all": META["h_all"], "cites_date": META["cites_date"]}.items():
+        text = text.replace("{{" + k + "}}", str(v))
     lines = text.split("\n")
     out, para, i = [], [], 0
 
@@ -245,7 +247,7 @@ ICON_ARROW = '<svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentCo
 
 def social_links():
     labels = {"scholar": "Google Scholar", "orcid": "ORCID", "linkedin": "LinkedIn", "github": "GitHub",
-              "youtube": "YouTube", "researchgate": "ResearchGate"}
+              "youtube": "YouTube", "researchgate": "ResearchGate", "researchmap": "researchmap"}
     out = []
     for k, url in site["links"].items():
         if url:
@@ -318,7 +320,7 @@ def shell(title, body, desc, url, jsonld=None, cls="", noindex=False):
     </div>
     <div>
       <div class="foot-h">Site</div>
-      <p class="small"><a href="/tools/">Tools</a> · <a href="/papers/">Papers</a> · <a href="/methods/">Methods</a> · <a href="/themes/">Themes</a><br><a href="/writing/">Writing</a> · <a href="/videos/">Videos</a> · <a href="/wiki/">Wiki</a> · <a href="/about/">About</a><br><a href="/work-with-me/">Work with me</a> · <a href="/students/">Join me</a></p>
+      <p class="small"><a href="/tools/">Tools</a> · <a href="/papers/">Papers</a> · <a href="/methods/">Methods</a> · <a href="/themes/">Themes</a><br><a href="/writing/">Writing</a> · <a href="/videos/">Videos</a> · <a href="/wiki/">Wiki</a> · <a href="/about/">About</a> · <a href="/cv/">CV</a><br><a href="/work-with-me/">Work with me</a> · <a href="/students/">Join me</a></p>
       <p class="muted small">Static HTML, no trackers. Updated {TODAY}.</p>
     </div>
   </div>
@@ -373,7 +375,7 @@ def paper_row(p, show_hook=True):
     themes = [p["theme"]] + p.get("theme2", [])
     data = f'data-year="{p["year"]}" data-theme="{" ".join(themes)}" data-skills="{" ".join(p["skills"])}" data-lead="{int(p["lead"])}" data-first="{int("First author" in p["roles"])}"'
     venue = esc(p["journal"])
-    cites = f'<span class="muted">· {p["cites"]} citations</span>' if p.get("cites") else ""
+    cites = f'<span class="muted">· {p["cites"]} citation{"s" if p["cites"] != 1 else ""}</span>' if p.get("cites") else ""
     hook = f'<p class="hook">{esc(p["hook"])}</p>' if show_hook and p.get("hook") else ""
     tool = TOOL_BY_PAPER.get(p["slug"])
     toolhtml = f' <a class="badge badge-tool" href="/tools/{tool["slug"]}/">Tool</a>' if tool else ""
@@ -480,7 +482,7 @@ def build_home():
   </div>
 </div></section>"""
 
-    stats = [(META["n_all"], "peer-reviewed works"), (META["n_lead"], "as lead author"), (META["cites_all"], "Crossref citations"),
+    stats = [(META["n_all"], "publications"), (META["n_lead"], "as lead author"), (META["cites_all"], "Crossref citations"),
              (META["h_all"], "h-index"), (f"{YEARS[0]}–{YEARS[-1]}", "years publishing"), (GEO_COUNT, "case-study geographies")]
     stat_html = "".join(f'<div class="stat"><div class="stat-n mono">{v}</div><div class="stat-l">{l}</div></div>' for v, l in stats)
     stats_sec = f'<section class="stats"><div class="wrap stat-grid">{stat_html}</div></section>'
@@ -530,7 +532,7 @@ def build_home():
 </div></section>"""
 
     jsonld = [{
-        "@context": "https://schema.org", "@type": "Person", "name": ME, "email": "mailto:" + EMAIL, "url": BASE,
+        "@context": "https://schema.org", "@type": "Person", "name": ME, "alternateName": site["alternate_names"], "email": "mailto:" + EMAIL, "url": BASE,
         "jobTitle": "Sustainability scientist and life cycle systems analyst",
         "affiliation": [{"@type": "Organization", "name": a["name"], "url": a["url"]} for a in site["affiliations"]],
         "knowsAbout": site["keywords"], "sameAs": [u for u in site["links"].values() if u],
@@ -547,7 +549,7 @@ def build_papers():
     rows = "".join(paper_row(p) for p in CORE)
     liu = "".join(paper_row(p, show_hook=False) for p in LIU)
     body = f"""<section class="sec"><div class="wrap">
-  <div class="page-head"><h1>Papers</h1><p class="lead">{META['n_all']} works since {YEARS[0]}: {len(CORE)} in my core systems-analysis portfolio and {len(LIU)} supporting collaborations in soil chemistry. Citation counts are from Crossref and usually run lower than Google Scholar.</p></div>
+  <div class="page-head"><h1>Papers</h1><p class="lead">{META['n_all']} works since {YEARS[0]}: {len(CORE)} in my core systems-analysis portfolio and {len(LIU)} supporting collaborations in soil chemistry. They include {sum(p.get("note") == "Book chapter" for p in PUBS)} book chapters. Citation counts are from Crossref ({META['cites_date']}) and usually run lower than Google Scholar.</p></div>
   <div class="filters" id="filters">
     <div class="f-row"><span class="f-lab">Theme</span>{theme_f}</div>
     <div class="f-row"><span class="f-lab">Method</span>{skill_f}</div>
@@ -559,7 +561,7 @@ def build_papers():
   <p class="lead">Environmental soil chemistry and remediation at National Chung Hsing University, Taiwan. The group designs sorbents and minerals for Cr(VI), phosphate, Pb, As and Tl and probes their mechanisms with synchrotron X-ray spectroscopy. My role in these was supporting, so they sit apart from the core portfolio and are not counted in its method and theme numbers.</p>
   <ol class="pubs pubs-liu">{liu}</ol>
 </div></section>"""
-    emit("/papers/", "Papers", body, f"All {META['n_all']} peer-reviewed papers by {ME} on life cycle assessment, prospective LCA, social LCA, techno-economic analysis and system dynamics, filterable by theme and method.")
+    emit("/papers/", "Papers", body, f"All {META['n_all']} publications by {ME} on life cycle assessment, prospective LCA, social LCA, techno-economic analysis and system dynamics, filterable by theme and method.")
 
     for p in PUBS:
         themes = [p["theme"]] + p.get("theme2", [])
@@ -576,6 +578,8 @@ def build_papers():
         hook = f'<p class="lead">{esc(p["hook"])}</p>' if p.get("hook") else ""
         venue = f'<em>{esc(p["journal"])}</em>'
         doi_html = f' · <a href="https://doi.org/{esc(p["doi"])}" target="_blank" rel="noopener">doi:{esc(p["doi"])}</a>' if p.get("doi") else ""
+        if p.get("link"):
+            doi_html += f' · <a href="{esc(p["link"])}" target="_blank" rel="noopener">Full text</a>'
         if p.get("vol"):
             venue += f' {esc(p["vol"])}'
         if p.get("page"):
@@ -587,7 +591,7 @@ def build_papers():
   {hook}
   <div class="paper-meta">
     <p>{fmt_authors(p)}</p>
-    <p>{venue} ({p['year']}){doi_html}{" · " + str(p['cites']) + " citations" if p.get('cites') else ""}</p>
+    <p>{venue} ({p['year']}){doi_html}{" · " + str(p['cites']) + (" citations" if p['cites'] != 1 else " citation") if p.get('cites') else ""}</p>
     <p>{role_badges(p)} {chips}</p>
     {credit}{note}
   </div>
@@ -599,6 +603,8 @@ def build_papers():
               "author": [{"@type": "Person", "name": a} for a in p["authors"]],
               "datePublished": str(p["year"]), "isPartOf": {"@type": "Periodical", "name": p["journal"]},
               "url": BASE + p["url"]}
+        if p.get("note") == "Book chapter":
+            ld["@type"], ld["isPartOf"] = "Chapter", {"@type": "Book", "name": p["journal"]}
         if p.get("doi"):
             ld["identifier"] = "https://doi.org/" + p["doi"]
         if p.get("hook"):
@@ -752,7 +758,7 @@ def build_wiki():
   {side()}
   <div class="wiki-main prose">
     <h1>Research wiki</h1>
-    <p class="lead">A linked set of notes on my papers, the methods and concepts behind them, the materials, places and institutions involved, and the people I work with. It is compiled from the full text of the papers with an LLM assistant, then read and corrected by me; treat it as a map, and check numbers against the papers before quoting.</p>
+    <p class="lead">A linked set of notes on my papers, the methods and concepts behind them, the materials, places and institutions involved, and the people I work with. It is compiled from the full text of the papers with an LLM assistant, then read and corrected by me; treat it as a map, and check numbers against the papers before quoting. It covers {len(groups.get("Sources", []))} of my core papers; newer additions are on the <a href="/papers/">papers page</a> only.</p>
     {"".join(idx)}
   </div>
 </div></section>"""

@@ -6,7 +6,7 @@ nav: Join me
 
 # Join me
 
-I supervise and co-supervise students at the University of Tokyo and collaborate with early-career researchers elsewhere. If you want to learn how to put honest numbers on a technology before the world has decided it is green, we should talk.
+I co-supervise about 14 graduate students (6 doctoral and 8 master's) in the Kikuchi Laboratory at the University of Tokyo, together with Prof. Yasunori Kikuchi and Dr. Yuichiro Kanematsu, and collaborate with early-career researchers elsewhere. If you want to learn how to put honest numbers on a technology before the world has decided it is green, we should talk.
 
 ## What you would work on
 
@@ -25,4 +25,4 @@ People who are comfortable with a spreadsheet, a Python script and a conversatio
 - **Visiting researchers and interns** from partner institutions, typically three to twelve months.
 - **Remote collaboration** on a specific paper or tool when a visit is not possible.
 
-Email me at [{{email}}](mailto:{{email}}) with a short note on your background and what you would like to work on. A CV helps; a polished proposal is not needed.
+I work in English, Chinese and Malay. Email me at [{{email}}](mailto:{{email}}) with a short note on your background and what you would like to work on. A CV helps; a polished proposal is not needed.

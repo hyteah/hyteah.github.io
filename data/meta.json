@@ -1,10 +1,11 @@
 {
- "n_all": 42,
- "n_first": 8,
- "n_lead": 17,
- "cites_all": 878,
- "h_all": 18,
+ "n_all": 62,
+ "n_first": 9,
+ "n_lead": 18,
+ "cites_all": 1128,
+ "h_all": 19,
  "h_core": 14,
+ "cites_date": "December 2026",
  "n_files": 45,
  "tools": [
   [
@@ -45,6 +46,10 @@
  "venues": [
   [
    "Journal of Cleaner Production",
+   7
+  ],
+  [
+   "Systems and Control Transactions",
    5
   ],
   [
@@ -56,6 +61,10 @@
    4
   ],
   [
+   "Computer Aided Chemical Engineering",
+   3
+  ],
+  [
    "ACS Sustainable Chemistry & Engineering",
    2
   ],
@@ -64,7 +73,15 @@
    2
   ],
   [
+   "Environmental Pollution",
+   2
+  ],
+  [
    "Journal of Hazardous Materials",
+   2
+  ],
+  [
+   "Journal of Sustainability",
    2
   ],
   [
@@ -72,15 +89,31 @@
    2
   ],
   [
+   "Scientific Reports",
+   2
+  ],
+  [
+   "Sustainability Science: Field Methods and Exercises (Springer)",
+   2
+  ],
+  [
+   "Sustainable Production and Consumption",
+   2
+  ],
+  [
+   "Chemosphere",
+   1
+  ],
+  [
    "Clean Technologies and Environmental Policy",
    1
   ],
   [
-   "Environmental Impact Assessment Review",
+   "Ecotoxicology and Environmental Safety",
    1
   ],
   [
-   "Environmental Pollution",
+   "Environmental Impact Assessment Review",
    1
   ],
   [
@@ -100,6 +133,10 @@
    1
   ],
   [
+   "Journal of Agricultural and Food Chemistry",
+   1
+  ],
+  [
    "Journal of Environmental Management",
    1
   ],
@@ -109,10 +146,6 @@
   ],
   [
    "Journal of Materials Chemistry A",
-   1
-  ],
-  [
-   "Journal of Sustainability",
    1
   ],
   [
@@ -140,41 +173,37 @@
    1
   ],
   [
-   "Scientific Reports",
-   1
-  ],
-  [
-   "Sustainable Production and Consumption",
-   1
-  ],
-  [
-   "Systems and Control Transactions",
+   "Royal Society Open Science",
    1
   ],
   [
    "The International Journal of Life Cycle Assessment",
+   1
+  ],
+  [
+   "Toxicon",
    1
   ]
  ],
  "people": [
   [
    "Yasunori Kikuchi",
-   13,
+   21,
    "UTokyo"
   ],
   [
    "Yuichiro Kanematsu",
-   6,
+   13,
    "UTokyo"
   ],
   [
    "Eri Amasawa",
-   4,
+   5,
    "S-LCA & mobility"
   ],
   [
    "Motoharu Onuki",
-   4,
+   5,
    "UTokyo"
   ],
   [
@@ -216,7 +245,7 @@
  "geo": [
   [
    "Japan",
-   7
+   12
   ],
   [
    "Malaysia",
@@ -228,7 +257,7 @@
   ],
   [
    "China",
-   2
+   3
   ],
   [
    "India",
@@ -240,6 +269,10 @@
   ],
   [
    "Pakistan (recycling comparison)",
+   1
+  ],
+  [
+   "South Pacific (Cook Islands, French Polynesia)",
    1
   ]
  ],
@@ -347,6 +380,6 @@
    "Writing – review & editing (J. Environ. Manage.; Bioresour. Technol.)"
   ]
  ],
- "cites_liu": 419,
- "cites_core": 459
+ "cites_liu": 588,
+ "cites_core": 540
 }
