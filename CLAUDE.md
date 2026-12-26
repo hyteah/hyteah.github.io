@@ -4,6 +4,8 @@ Personal homepage of Heng Yi Teah (sustainability scientist, life cycle systems 
 Static site, **Python standard library only** (no pip, no npm). Build: `python3 build.py` → `dist/`.
 Preview: `python3 serve.py 8787` then open http://localhost:8787 (rebuilds on every page load).
 Deploy: push to `main`; `.github/workflows/deploy.yml` builds and publishes to GitHub Pages.
+Live at https://hyteah.github.io (public repository `hyteah/hyteah.github.io`). The domain hengyiteah.com is not
+registered yet; once it is, set `base_url` and `cname` in `site.json`. Links are root-relative, so the site must stay at the root of its address.
 
 The owner supervises but does not edit code. Keep changes small, preview them in the browser pane,
 and describe what changed in plain words. Never commit `dist/`.
@@ -16,7 +18,7 @@ and describe what changed in plain words. Never commit `dist/`.
 | Publications (62) | `data/publications.json` | One object per paper. `group`: `core` or `liu` (supporting collaborations, listed separately). `theme` (one of `data/themes.json` keys), `theme2` (extra themes), `skills` (keys of `data/skills.json`), `roles`, `credit`, `hook` (one-sentence plain-language result shown everywhere), `lead` (bool), `wiki` (key of a Sources page in `data/wiki.json` or null), `doi` (may be null), optional `link` (full-text URL) and `note` (short remark; exactly `Book chapter` marks a chapter). |
 | Headline numbers and highlights | `data/meta.json` | `highlights[]` = the six "Selected results" cards on the home page (`id` refers to a publication `id`). Citation counts come from Crossref; update `cites` per paper and `cites_all`/`h_all`/`cites_date` here together. |
 | Methods (11) and themes (6) | `data/skills.json`, `data/themes.json` | Colours, names, descriptions. The method × theme heatmap is computed from core papers. |
-| Research wiki (104 pages) | `data/wiki.json` | `{key: {g: group, t: title, h: html}}`. Pages `index` and `log` are not published. Sources pages are not published as wiki pages; their content is embedded in the matching paper page instead. |
+| Research wiki (84 pages) | `data/wiki.json` | `{key: {g: group, t: title, h: html}}`. Pages `index` and `log` are not published. The 20 `People` pages are held back until the owner has reviewed them: they live only on the owner's Mac in `private/wiki-people.json` (ignored by git); merge its `pages` back into `data/wiki.json` to publish them. Sources pages are not published as wiki pages; their content is embedded in the matching paper page instead. |
 | Tools / apps | `content/tools.json` | `status`: `coming-soon` or `live`. Set `launch_url` (and optional `repo_url`) when live. `paper` = slug of the related paper. `cover`: `lab`, `soc` or `bio` (generated artwork) — a real screenshot can replace it later. |
 | Columns | `content/writing.json` | `series` (the 毅论环境 column in Sin Chew Daily) + `items[]` with `date`, `title_zh`, `title` (English translation), `summary`, `url` (null → no link; add the sinchew.com.my URL when known), optional `coauthor`. Newspaper scans are NOT published (copyright). |
 | Videos | `content/videos.json` | `youtube_id` null → placeholder tile. Set `channel_url` when known. |

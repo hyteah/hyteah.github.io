@@ -758,7 +758,7 @@ def build_wiki():
   {side()}
   <div class="wiki-main prose">
     <h1>Research wiki</h1>
-    <p class="lead">A linked set of notes on my papers, the methods and concepts behind them, the materials, places and institutions involved, and the people I work with. It is compiled from the full text of the papers with an LLM assistant, then read and corrected by me; treat it as a map, and check numbers against the papers before quoting. It covers {len(groups.get("Sources", []))} of my core papers; newer additions are on the <a href="/papers/">papers page</a> only.</p>
+    <p class="lead">A linked set of notes on my papers, the methods and concepts behind them, and the materials, places and institutions involved. It is compiled from the full text of the papers with an LLM assistant, then read and corrected by me; treat it as a map, and check numbers against the papers before quoting. It covers {len(groups.get("Sources", []))} of my core papers; newer additions are on the <a href="/papers/">papers page</a> only.</p>
     {"".join(idx)}
   </div>
 </div></section>"""

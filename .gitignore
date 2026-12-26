@@ -4,3 +4,5 @@ __pycache__/
 # Newspaper scans stay on this Mac only (copyright)
 毅論環境_pdf*
 *.zip
+# Held back from the public site and repository
+private/
