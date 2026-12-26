@@ -35,6 +35,7 @@ WRITING_DATA = load("content/writing.json")
 WRITING = WRITING_DATA["items"]
 SERIES = WRITING_DATA["series"]
 VIDEOS = load("content/videos.json")
+LIVE_VIDEOS = [v for v in VIDEOS["videos"] if v.get("youtube_id")]  # the Videos section stays hidden until there is one
 
 BASE = site["base_url"].rstrip("/")
 ME = site["name"]
@@ -239,6 +240,9 @@ def wiki_summary(key):
 
 NAV = [("/tools/", "Tools"), ("/papers/", "Papers"), ("/writing/", "Writing"), ("/videos/", "Videos"),
        ("/wiki/", "Wiki"), ("/about/", "About")]
+if not LIVE_VIDEOS:
+    NAV = [n for n in NAV if n[0] != "/videos/"]
+FOOT_VIDEOS = '<a href="/videos/">Videos</a> · ' if LIVE_VIDEOS else ""
 
 ICON_SUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>'
 ICON_MOON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>'
@@ -320,7 +324,7 @@ def shell(title, body, desc, url, jsonld=None, cls="", noindex=False):
     </div>
     <div>
       <div class="foot-h">Site</div>
-      <p class="small"><a href="/tools/">Tools</a> · <a href="/papers/">Papers</a> · <a href="/methods/">Methods</a> · <a href="/themes/">Themes</a><br><a href="/writing/">Writing</a> · <a href="/videos/">Videos</a> · <a href="/wiki/">Wiki</a> · <a href="/about/">About</a> · <a href="/cv/">CV</a><br><a href="/work-with-me/">Work with me</a> · <a href="/students/">Join me</a></p>
+      <p class="small"><a href="/tools/">Tools</a> · <a href="/papers/">Papers</a> · <a href="/methods/">Methods</a> · <a href="/themes/">Themes</a><br><a href="/writing/">Writing</a> · {FOOT_VIDEOS}<a href="/wiki/">Wiki</a> · <a href="/about/">About</a> · <a href="/cv/">CV</a><br><a href="/work-with-me/">Work with me</a> · <a href="/students/">Join me</a></p>
       <p class="muted small">Static HTML, no trackers. Updated {TODAY}.</p>
     </div>
   </div>
@@ -515,11 +519,12 @@ def build_home():
         f'<li><a href="{esc(w["url"]) if w.get("url") else "/writing/"}"><span class="muted small">{esc(SERIES["name_zh"])} · {w["date"][:4]}</span><br><span class="zh">{esc(w["title_zh"])}</span><br><span class="muted small">{esc(w["title"])}</span></a></li>'
         for w in WRITING[:3])
     v_items = "".join(
-        f'<li><a href="/videos/"><span class="muted small">{v["date"][:4]}</span><br>{esc(v["title"])}</a></li>' for v in VIDEOS["videos"][:3])
-    wv_sec = section("Writing and video", f"A newspaper column in Sin Chew Daily, Malaysia, and short explainers, for people who will never read the papers.", body=f"""
-<div class="grid2">
+        f'<li><a href="/videos/"><span class="muted small">{v["date"][:4]}</span><br>{esc(v["title"])}</a></li>' for v in LIVE_VIDEOS[:3])
+    v_card = f'<div class="card card-pad reveal"><h3>Videos</h3><ul class="plain">{v_items}</ul><a class="more" href="/videos/">All videos {ICON_ARROW}</a></div>' if LIVE_VIDEOS else ""
+    wv_sec = section("Writing and video" if LIVE_VIDEOS else "Writing", f"A newspaper column in Sin Chew Daily, Malaysia,{' and short explainers,' if LIVE_VIDEOS else ''} for people who will never read the papers.", body=f"""
+<div class="{'grid2' if LIVE_VIDEOS else ''}">
   <div class="card card-pad reveal"><h3>{esc(SERIES["name_zh"])} · {esc(SERIES["name"])}</h3><ul class="plain">{w_items}</ul><a class="more" href="/writing/">All writing {ICON_ARROW}</a></div>
-  <div class="card card-pad reveal"><h3>Videos</h3><ul class="plain">{v_items}</ul><a class="more" href="/videos/">All videos {ICON_ARROW}</a></div>
+  {v_card}
 </div>""")
 
     offers = "".join(
@@ -702,12 +707,11 @@ def build_writing_videos():
 </div></section>"""
     emit("/writing/", "Writing", body, f"{SERIES['name_zh']}: {ME}'s column in Sin Chew Daily, Malaysia, on electric cars, solar power, carbon tax, carbon credits, haze and the energy transition, explained for general readers.")
 
+    if not LIVE_VIDEOS:
+        return
     vids = []
-    for v in VIDEOS["videos"]:
-        if v.get("youtube_id"):
-            media = f'<lite-yt class="video" data-id="{esc(v["youtube_id"])}"><a href="https://www.youtube.com/watch?v={esc(v["youtube_id"])}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/{esc(v["youtube_id"])}/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span></a></lite-yt>'
-        else:
-            media = '<div class="video video-ph"><span>Video coming soon</span></div>'
+    for v in LIVE_VIDEOS:
+        media = f'<lite-yt class="video" data-id="{esc(v["youtube_id"])}"><a href="https://www.youtube.com/watch?v={esc(v["youtube_id"])}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/{esc(v["youtube_id"])}/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span></a></lite-yt>'
         vids.append(f'<div class="card reveal">{media}<div class="card-body"><div class="mono muted small">{v["date"]}</div><h3>{esc(v["title"])}</h3><p>{esc(v["summary"])}</p></div></div>')
     ch = f'<a class="btn" href="{esc(VIDEOS["channel_url"])}" target="_blank" rel="noopener">Visit the channel {ICON_ARROW}</a>' if VIDEOS.get("channel_url") else ""
     body = f"""<section class="sec"><div class="wrap">
