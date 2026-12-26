@@ -498,7 +498,14 @@ def section(title, lead="", more=None, body="", id_=None, cls=""):
 def build_home():
     portrait = ('<img class="portrait" src="/img/portrait.jpg" alt="Portrait of Heng Yi Teah" width="520" height="640">'
                 if PORTRAIT else '<div class="portrait portrait-ph" role="img" aria-label="Portrait placeholder"><span>HT</span></div>')
-    hero = f"""<section class="hero"><div class="wrap hero-grid">
+    photo = site.get("hero_photo")
+    if photo:
+        visual = f"""<figure class="hero-photo"><img src="/img/{esc(photo['file'])}" alt="{esc(photo['alt'])}" width="{photo['width']}" height="{photo['height']}"><figcaption>{esc(photo['caption'])}</figcaption></figure>"""
+    else:
+        visual = f"""{portrait}
+    <div class="float-chip chip-a"><span class="mono">{META['cites_all']}</span> citations</div>
+    <div class="float-chip chip-b">{esc(site['location'])}</div>"""
+    hero = f"""<section class="hero"><div class="wrap hero-grid{' has-photo' if photo else ''}">
   <div class="hero-text">
     <p class="eyebrow">{esc(site['role'])}</p>
     <h1>I check whether <em>green tech</em> is really green.</h1>
@@ -510,9 +517,7 @@ def build_home():
     </div>
   </div>
   <div class="hero-visual">
-    {portrait}
-    <div class="float-chip chip-a"><span class="mono">{META['cites_all']}</span> citations</div>
-    <div class="float-chip chip-b">{esc(site['location'])}</div>
+    {visual}
   </div>
 </div></section>"""
 

@@ -23,7 +23,8 @@ and describe what changed in plain words. Never commit `dist/`.
 | Columns | `content/writing.json` | `series` (the 毅论环境 column in Sin Chew Daily) + `items[]` with `date`, `title_zh`, `title` (English translation), `summary`, `url` (null → no link; add the sinchew.com.my URL when known), optional `coauthor`. Newspaper scans are NOT published (copyright). |
 | Videos | `content/videos.json` | Either `youtube_id`, or `file` + `poster` in `static/video/` (H.264 MP4, keep under ~25 MB; optional `duration` "m:ss" and `paper` slug, which also shows the video on the paper page). Neither → entry hidden. With no visible video, the whole Videos section (page, menu, footer, home card) is hidden; it comes back by itself once one is added. Set `channel_url` when known. |
 | About, CV, Work with me, Join me | `content/pages/*.md` | Front matter `title`, `description`. Minimal Markdown (headings, lists, bold, links). `{{email}}`, `{{n_all}}`, `{{n_liu}}`, `{{cites_all}}`, `{{h_all}}`, `{{cites_date}}` expand. The CV page gives no grant amounts, and leaves out confidential contracts and papers still under review. |
-| Portrait | `static/img/portrait.jpg` | 4:5 ratio, ~1000px wide. Absent → monogram placeholder is shown. |
+| Hero photo | `hero_photo` in `site.json`, file in `static/img/` | Landscape photo at the top of the home page with `alt` and `caption`. Takes the place of the portrait; remove the entry to go back to it. |
+| Portrait | `static/img/portrait.jpg` | 4:5 ratio, ~1000px wide. Used when there is no `hero_photo`; absent → monogram placeholder. |
 | Paper icons | `icons.py` | Flat 64×64 SVG icons keyed by name; each paper picks one via `icon` in `data/publications.json`. Preview all at `/icons/` (not indexed). Add a new icon by adding an entry; use the palette names in braces. |
 | Styles, scripts | `static/css/style.css`, `static/js/main.js` | Design tokens at the top of the CSS. Light and dark themes. |
 

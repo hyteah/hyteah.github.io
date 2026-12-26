@@ -5,6 +5,11 @@
   "role": "Sustainability scientist · life cycle systems analyst · consultant",
   "tagline": "I check whether green tech is really green.",
   "hero_sub": "I model the environmental, economic and social footprints of technologies, from battery chemistries still at the lab bench to palm-oil mill effluent turned into electricity, so that researchers, companies and policymakers can choose well before lock-in. Increasingly, I build AI-assisted tools so others can run these analyses too.",
+  "hero_photo": {
+    "file": "mjvc-2026-workshop.jpg", "width": 1370, "height": 878,
+    "alt": "Conference stage with a large slide introducing Project Lecturer Dr. Teah Heng Yi, Workshop Coordinator and LCA Expert, University of Tokyo, and his talk on measuring circularity. Two people stand at the podium and three panellists are seated.",
+    "caption": "Introducing my talk on measuring circularity, Circular Economy in Asia-Pacific Workshop, MJVC 2026, Hiroshima"
+  },
   "affiliations": [
     {"name": "Presidential Endowed Chair for “Platinum Society”, The University of Tokyo", "url": "https://www.u-tokyo.ac.jp/", "period": "2023 – now"}
   ],
